@@ -1,0 +1,63 @@
+[
+  {
+    "file": "hubble-catches-scattered-light-from-the-boo-0db9cf.jpg",
+    "title": "Hubble catches scattered light from the Boomerang Nebula (opo0525a).jpg",
+    "author": "NASA, ESA and The Hubble Heritage Team (STScI/AURA)",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Hubble_catches_scattered_light_from_the_Boomerang_Nebula_(opo0525a).jpg",
+    "credit": "NASA, ESA and The Hubble Heritage Team (STScI/AURA) · Public domain",
+    "onscreen": "NASA, ESA and The Hubble Heritage Team (STScI/AURA) · Public domain",
+    "size": [
+      1600,
+      1485
+    ],
+    "description": "The NASA / ESA Hubble Space Telescope caught the Boomerang Nebula in images taken with the Advanced Camera for Surveys in early 2005. This reflecting cloud of dust and gas has two nearly symmetric lobes of matter that are being ejected from a central star. Each lobe of the nebula is nearly one light"
+  },
+  {
+    "file": "true-shape-of-the-boomerang-potw1724a.jpg",
+    "title": "True shape of the Boomerang (potw1724a).jpg",
+    "author": "ALMA (ESO/NAOJ/NRAO)/R. Sahai",
+    "license": "CC BY 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:True_shape_of_the_Boomerang_(potw1724a).jpg",
+    "credit": "ALMA (ESO/NAOJ/NRAO)/R. Sahai · CC BY 4.0 · ESO",
+    "onscreen": "ALMA (ESO/NAOJ/NRAO)/R. Sahai · CC BY 4.0 · ESO",
+    "size": [
+      1600,
+      1600
+    ],
+    "description": "This Picture of Week shows the Boomerang Nebula , a protoplanetary nebula , as seen by the Atacama Large Millimeter/submillimeter Array (ALMA) . The background purple structure, as seen in visible light with the NASA/ESA Hubble Space Telescope , shows a classic double-lobe shape with a very narrow c",
+    "source_primary": "https://www.eso.org/public/images/potw1724a/"
+  },
+  {
+    "file": "the-boomerang-nebula-the-coolest-place-in-t-6f5651.jpg",
+    "title": "The Boomerang Nebula - the coolest place in the Universe? (heic0301a).tiff",
+    "author": "European Space Agency , NASA",
+    "license": "CC BY 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:The_Boomerang_Nebula_-_the_coolest_place_in_the_Universe%3F_(heic0301a).tiff",
+    "credit": "European Space Agency, NASA · CC BY 4.0 · ESA/Hubble",
+    "onscreen": "European Space Agency, NASA · CC BY 4.0 · ESA/Hubble",
+    "size": [
+      1600,
+      1600
+    ],
+    "description": "The Boomerang Nebula is a young planetary nebula and the coldest object found in the Universe so far. The NASA / ESA Hubble Space Telescope image is yet another example of how Hubble's sharp eye reveals surprising details in celestial objects.This NASA / ESA Hubble Space Telescope image shows a youn",
+    "license_note": "Commons помечает Public domain, первоисточник esahubble.org — CC BY 4.0 с обязательной строкой «European Space Agency, NASA»; берём строже",
+    "source_primary": "https://esahubble.org/images/heic0301a/"
+  },
+  {
+    "file": "sest-crop.jpg",
+    "title": "Swedish-ESO Submillimetre Telescope The Sentinel.jpg",
+    "author": "ESO/A. Santerne",
+    "license": "CC BY 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Swedish-ESO_Submillimetre_Telescope_The_Sentinel.jpg",
+    "credit": "ESO/A. Santerne · CC BY 4.0 · ESO · кадр",
+    "onscreen": "ESO/A. Santerne · CC BY 4.0 · ESO · кадр",
+    "size": [
+      900,
+      670
+    ],
+    "description": "Here we see the now-obsolete Swedish–ESO Submillimetre Telescope (SEST), watching vigilantly over the horizon at ESO’s La Silla Observatory like a sentinel. Below, stratus clouds blanket the valley. SEST was installed at La Silla in 1987, and at the time of its first light was the only large submill",
+    "cropped_from": "swedish-eso-submillimetre-telescope-the-sentinel.jpg",
+    "source_primary": "https://www.eso.org/public/images/potw1529a/"
+  }
+]

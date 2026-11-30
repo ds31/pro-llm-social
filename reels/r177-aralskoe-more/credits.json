@@ -1,0 +1,74 @@
+[
+  {
+    "file": "aral-sea-1964-nasa-space-image.jpg",
+    "title": "Aral Sea, 1964 NASA space image.jpg",
+    "author": "Argon (ВВС США), архив USGS EROS; NASA Earth Observatory",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Aral_Sea,_1964_NASA_space_image.jpg",
+    "credit": "Argon · USGS EROS / NASA Earth Observatory · 22.08.1964 · Public domain · Wikimedia Commons",
+    "onscreen": "Argon · USGS EROS / NASA Earth Observatory · 22.08.1964 · Public domain · Wikimedia Commons",
+    "size": [
+      3840,
+      3840
+    ],
+    "description": "Earliest image from space of the Aral Sea taken by NASA, when it was at full size."
+  },
+  {
+    "file": "aral-sea-from-august-25-2026.jpg",
+    "title": "Aral Sea from August 25, 2026.png",
+    "author": "NASA Worldview (MODIS, Terra)",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Aral_Sea_from_August_25,_2026.png",
+    "credit": "NASA Worldview · MODIS Terra, 25.08.2026 · Public domain · Wikimedia Commons",
+    "onscreen": "NASA Worldview · MODIS Terra, 25.08.2026 · Public domain · Wikimedia Commons",
+    "size": [
+      3271,
+      3271
+    ],
+    "description": "Satellite image of the Aral Sea from August 25, 2026"
+  },
+  {
+    "file": "shrinking-aral-sea-15225687200.jpg",
+    "title": "Shrinking Aral Sea (15225687200).jpg",
+    "author": "NASA Goddard Space Flight Center",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Shrinking_Aral_Sea_(15225687200).jpg",
+    "credit": "NASA Goddard · MODIS Terra 2000 и 2014 · Public domain · Wikimedia Commons",
+    "onscreen": "NASA Goddard · MODIS Terra 2000 и 2014 · Public domain · Wikimedia Commons",
+    "size": [
+      3840,
+      1920
+    ],
+    "description": "(Aral Sea: left 2014 and right 2000, 1960 extent black line) In the 1960s, the Soviet Union undertook a major water diversion project on the arid plains of Kazakhstan, Uzbekistan, and Turkmenistan. The region’s two major rivers, fed by snowmelt and precipitation in faraway mountains, were used to tr"
+  },
+  {
+    "file": "aral-2000-modis.jpg",
+    "title": "Shrinking Aral Sea (15225687200).jpg",
+    "author": "NASA Goddard Space Flight Center",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Shrinking_Aral_Sea_(15225687200).jpg",
+    "credit": "NASA Goddard · MODIS Terra, 25.08.2000 · Public domain · Wikimedia Commons · кадр",
+    "onscreen": "NASA Goddard · MODIS Terra, 25.08.2000 · Public domain · Wikimedia Commons · кадр",
+    "size": [
+      1904,
+      1920
+    ],
+    "description": "(Aral Sea: left 2014 and right 2000, 1960 extent black line) In the 1960s, the Soviet Union undertook a major water diversion project on the arid plains of Kazakhstan, Uzbekistan, and Turkmenistan. The region’s two major rivers, fed by snowmelt and precipitation in faraway mountains, were used to tr",
+    "cropped_from": "shrinking-aral-sea-15225687200.jpg"
+  },
+  {
+    "file": "aral-2014-modis.jpg",
+    "title": "Shrinking Aral Sea (15225687200).jpg",
+    "author": "NASA Goddard Space Flight Center",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Shrinking_Aral_Sea_(15225687200).jpg",
+    "credit": "NASA Goddard · MODIS Terra, 19.08.2014 · Public domain · Wikimedia Commons · кадр",
+    "onscreen": "NASA Goddard · MODIS Terra, 19.08.2014 · Public domain · Wikimedia Commons · кадр",
+    "size": [
+      1904,
+      1920
+    ],
+    "description": "(Aral Sea: left 2014 and right 2000, 1960 extent black line) In the 1960s, the Soviet Union undertook a major water diversion project on the arid plains of Kazakhstan, Uzbekistan, and Turkmenistan. The region’s two major rivers, fed by snowmelt and precipitation in faraway mountains, were used to tr",
+    "cropped_from": "shrinking-aral-sea-15225687200.jpg"
+  }
+]

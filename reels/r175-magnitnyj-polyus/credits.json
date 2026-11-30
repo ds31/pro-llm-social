@@ -1,0 +1,61 @@
+[
+  {
+    "file": "view-of-earth-showing-the-arctic-europe-and-asia.jpg",
+    "title": "View of Earth showing the Arctic, Europe, and Asia.jpg",
+    "author": "NASA/NOAA, Norman Kuring (Suomi NPP)",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:View_of_Earth_showing_the_Arctic,_Europe,_and_Asia.jpg",
+    "credit": "NASA/NOAA · Suomi NPP · Public domain · Wikimedia Commons",
+    "onscreen": "NASA/NOAA · Suomi NPP · Public domain · Wikimedia Commons",
+    "size": [
+      1600,
+      1600
+    ],
+    "description": "There have been many images of the full disc of Earth from space—a view often referred to as “the Blue Marble”—but few have looked quite like this. Using natural-color images from the Visible/Infrared Imaging Radiometer Suite (VIIRS) on the recently launched Suomi-NPP satellite, a NASA scientist has"
+  },
+  {
+    "file": "ncei-wmm2025-arctic-map.jpg",
+    "title": "World Magnetic Model 2025 Released | News | National Centers for Environmental Information (NCEI)",
+    "author": "ncei.noaa.gov",
+    "license": "скриншот первоисточника",
+    "source": "https://www.ncei.noaa.gov/news/world-magnetic-model-2025-released",
+    "credit": "скриншот ncei.noaa.gov · 01.12.2026 · кадрирование",
+    "onscreen": "скриншот ncei.noaa.gov · 01.12.2026 · кадр",
+    "size": [
+      822,
+      830
+    ],
+    "description": "кадр официальной страницы, с которой взята новость",
+    "cropped_from": "ncei-wmm2025.png"
+  },
+  {
+    "file": "ncei-wmm2025-title.jpg",
+    "title": "World Magnetic Model 2025 Released | News | National Centers for Environmental Information (NCEI)",
+    "author": "ncei.noaa.gov",
+    "license": "скриншот первоисточника",
+    "source": "https://www.ncei.noaa.gov/news/world-magnetic-model-2025-released",
+    "credit": "скриншот ncei.noaa.gov · 01.12.2026 · кадрирование",
+    "onscreen": "скриншот ncei.noaa.gov · 01.12.2026 · кадр",
+    "size": [
+      2350,
+      250
+    ],
+    "description": "кадр официальной страницы, с которой взята новость",
+    "cropped_from": "ncei-wmm2025.png"
+  },
+  {
+    "file": "ncei-wmm2025-smartphone.jpg",
+    "title": "World Magnetic Model 2025 Released | News | National Centers for Environmental Information (NCEI)",
+    "author": "ncei.noaa.gov",
+    "license": "скриншот первоисточника",
+    "source": "https://www.ncei.noaa.gov/news/world-magnetic-model-2025-released",
+    "credit": "скриншот ncei.noaa.gov · 01.12.2026 · кадрирование",
+    "onscreen": "скриншот ncei.noaa.gov · 01.12.2026 · кадр",
+    "size": [
+      1500,
+      108
+    ],
+    "description": "кадр официальной страницы, с которой взята новость",
+    "cropped_from": "ncei-wmm2025.png"
+  }
+]
