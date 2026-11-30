@@ -1,0 +1,45 @@
+[
+  {
+    "file": "the-sun-by-the-atmospheric-imaging-assembly-88eb38.jpg",
+    "title": "The Sun by the Atmospheric Imaging Assembly of NASA's Solar Dynamics Observatory - 20100819.jpg",
+    "author": "NASA/SDO (AIA)",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:The_Sun_by_the_Atmospheric_Imaging_Assembly_of_NASA%27s_Solar_Dynamics_Observatory_-_20100819.jpg",
+    "credit": "NASA/SDO (AIA) · Public domain · Wikimedia Commons",
+    "onscreen": "NASA/SDO (AIA) · Public domain · Wikimedia Commons",
+    "size": [
+      1600,
+      1527
+    ],
+    "description": "The Sun photographed at 304 angstroms by the Atmospheric Imaging Assembly (AIA 304) of NASA 's Solar Dynamics Observatory (SDO). This is a false-color image of the Sun observed in the extreme ultraviolet region of the spectrum."
+  },
+  {
+    "file": "sunspots-1302-sep-2011.jpg",
+    "title": "Sunspots 1302 Sep 2011.jpg",
+    "author": "NASA/SDO/HMI",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Sunspots_1302_Sep_2011.jpg",
+    "credit": "NASA/SDO/HMI · Public domain · Wikimedia Commons",
+    "onscreen": "NASA/SDO/HMI · Public domain · Wikimedia Commons",
+    "size": [
+      1600,
+      1600
+    ],
+    "description": "Sunspot 1302 has already produced two X-flares (X1.4 on Sept. 22nd and X1.9 on Sept. 24th). Each of the dark cores in this image from SDO is larger than Earth, and the entire active region stretches more than 100,000 km from end to end. The sunspot's magnetic field is currently crackling with sub-X-"
+  },
+  {
+    "file": "granuly-krop.jpg",
+    "title": "Solar granulation from the Vacuum Tower Telescope (noao-02641).jpg",
+    "author": "T. Rimmele/NSO/AURA/NSF",
+    "license": "CC BY 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Solar_granulation_from_the_Vacuum_Tower_Telescope_(noao-02641).jpg",
+    "credit": "T. Rimmele/NSO/AURA/NSF · CC BY 4.0 · Wikimedia Commons · кадрирование",
+    "onscreen": "T. Rimmele/NSO/AURA/NSF · CC BY 4.0 · Wikimedia Commons · кадрирование",
+    "size": [
+      1170,
+      1170
+    ],
+    "description": "The National Solar Observatory's Vacuum Tower Telescope (now redesignated as the Richard B. Dunn Solar Telescope) at the Sacramento Peak Observatory produced this picture, showing solar granulation on a scale of about 100km. Image provided by T. Rimmele (see NOAO press release 98-08).",
+    "cropped_from": "solar-granulation-from-the-vacuum-tower-tel-1f9faf.jpg"
+  }
+]
