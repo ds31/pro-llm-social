@@ -1,0 +1,45 @@
+[
+  {
+    "file": "nasa-apollo8-dec24-earthrise.jpg",
+    "title": "NASA-Apollo8-Dec24-Earthrise.jpg",
+    "author": "NASA/Bill Anders",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:NASA-Apollo8-Dec24-Earthrise.jpg",
+    "credit": "NASA/Bill Anders · Public domain · Wikimedia Commons",
+    "onscreen": "NASA/Bill Anders · Public domain · Wikimedia Commons",
+    "size": [
+      1600,
+      1600
+    ],
+    "description": "Taken by Apollo 8 crewmember Bill Anders on December 24, 1968, at mission time 075:49:07 [8] (16:40 UTC), while in orbit around the Moon, showing the Earth rising for the third time above the lunar horizon. The lunar horizon is approximately 780 kilometers from the spacecraft. Width of the photograp"
+  },
+  {
+    "file": "as08-13-2329.jpg",
+    "title": "AS08-13-2329.jpg",
+    "author": "William Anders/NASA",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:AS08-13-2329.jpg",
+    "credit": "William Anders/NASA · Public domain · Wikimedia Commons",
+    "onscreen": "William Anders/NASA · Public domain · Wikimedia Commons",
+    "size": [
+      1600,
+      1570
+    ],
+    "description": "The first Earthrise photographed by humans"
+  },
+  {
+    "file": "lro-earthrise-crop.jpg",
+    "title": "Earthrise over Compton crater -LRO full res.jpg",
+    "author": "NASA/GSFC/Arizona State University",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Earthrise_over_Compton_crater_-LRO_full_res.jpg",
+    "credit": "NASA/GSFC/Arizona State University · Public domain · Wikimedia Commons · кадрирование",
+    "onscreen": "NASA/GSFC/Arizona State University · Public domain · Wikimedia Commons · кадр",
+    "size": [
+      1600,
+      1400
+    ],
+    "description": "The Earth straddling the limb of the Moon, as seen from Lunar Reconnaissance Orbiter above Compton crater . The shadow in the foreground is from the crater's central peaks , while the mountains just above it can be seen in the 10 o'clock position within the crater in this image or the 12 o'clock pos",
+    "cropped_from": "earthrise-over-compton-crater-lro-full-res.jpg"
+  }
+]

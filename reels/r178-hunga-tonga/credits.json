@@ -1,0 +1,59 @@
+[
+  {
+    "file": "tonga-eruption-goes-17-1-15-2022.jpg",
+    "title": "Tonga Eruption GOES-17 1-15-2022.gif",
+    "author": "NOAA (GOES-17)",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Tonga_Eruption_GOES-17_1-15-2022.gif",
+    "credit": "NOAA · GOES-17 · Public domain · Wikimedia Commons",
+    "onscreen": "NOAA · GOES-17 · Public domain · Wikimedia Commons",
+    "size": [
+      1000,
+      1000
+    ],
+    "description": "Hunga Tonga eruption late (local time) on January 15, 2022, taken from the GOES-17 weather satellite. Acquisition period is approximately 10 minutes for each image.",
+    "note": "кадр 8 из 8 анимации GIF, 15.01.2022; сохранён как JPEG"
+  },
+  {
+    "file": "gravity-waves-from-hunga-tonga-eruption-svs-c61957.jpg",
+    "title": "Gravity waves from Hunga Tonga Eruption (SVS31277 - goes17 btemp diff 16x9 0018).tiff",
+    "author": "NASA's Goddard Space Flight Center / SVS (данные GOES-17)",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Gravity_waves_from_Hunga_Tonga_Eruption_(SVS31277_-_goes17_btemp_diff_16x9_0018).tiff",
+    "credit": "NASA GSFC SVS · данные GOES-17 · Public domain · Wikimedia Commons",
+    "onscreen": "NASA GSFC SVS · данные GOES-17 · Public domain · Wikimedia Commons",
+    "size": [
+      1920,
+      1080
+    ],
+    "description": "Cropped full resolution GOES17 water vapor channel difference animation."
+  },
+  {
+    "file": "hunga-tonga-hunga-ha-apai-volcano-24dec2021-hls-lg.jpg",
+    "title": "Hunga-Tonga-Hunga-Ha apai-volcano-24Dec2021 HLS lg.jpg",
+    "author": "NASA/USGS (Landsat 8)",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Hunga-Tonga-Hunga-Ha_apai-volcano-24Dec2021_HLS_lg.jpg",
+    "credit": "NASA/USGS · Landsat 8 · Public domain · Wikimedia Commons",
+    "onscreen": "NASA/USGS · Landsat 8 · Public domain · Wikimedia Commons",
+    "size": [
+      1920,
+      1084
+    ],
+    "description": "Ash Plume from Eruption at Hunga Tonga-Hunga Ha'apai, Tonga 24 December 2021 True-color Nadir, BRDF-Adjusted reflectance image of an ash plume emanating from an eruption at Hunga Tonga Hunga Ha'apai, Tonga on 24 December 2021. This image was acquired by the Operational Land Imager (OLI), aboard the "
+  },
+  {
+    "file": "iss-66-atmospheric-plume-from-2022-hunga-to-eb0f99.jpg",
+    "title": "ISS-66 Atmospheric plume from 2022 Hunga Tonga eruption - edited.jpg",
+    "author": "NASA / Kayla Barron (МКС)",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:ISS-66_Atmospheric_plume_from_2022_Hunga_Tonga_eruption_-_edited.jpg",
+    "credit": "NASA · МКС · Public domain · Wikimedia Commons",
+    "onscreen": "NASA · МКС · Public domain · Wikimedia Commons",
+    "size": [
+      1920,
+      1239
+    ],
+    "description": "The atmospheric plume from an underwater volcano eruption in the Pacific nation of Tonga is pictured from the International Space Station as it orbited 269 miles above the Pacific Ocean northwest of Auckland, New Zealand. Edited photo. - GMT016_19_39_Kayla Barron_1072_ATTN CEO Potential Volcanic Ash"
+  }
+]
