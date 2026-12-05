@@ -1,0 +1,46 @@
+[
+  {
+    "file": "qr-code-damaged.jpg",
+    "title": "QR Code Damaged.jpg",
+    "author": "Bobmath (Wikimedia Commons)",
+    "license": "CC0",
+    "source": "https://commons.wikimedia.org/wiki/File:QR_Code_Damaged.jpg",
+    "credit": "Bobmath · CC0 · Wikimedia Commons · 2012",
+    "onscreen": "Bobmath · CC0 · Wikimedia Commons · 2012",
+    "size": [
+      1600,
+      1600
+    ],
+    "description": "Порванный QR-код (уровень Q), всё ещё читается. Содержимое: http://en.m.wikipedia.org"
+  },
+  {
+    "file": "qrcode-ec-reed-solomon.jpg",
+    "title": "Error correction feature | QRcode.com | DENSO WAVE",
+    "author": "qrcode.com",
+    "license": "скриншот первоисточника",
+    "source": "https://www.qrcode.com/en/about/error_correction.html",
+    "credit": "скриншот qrcode.com (DENSO WAVE) · 05.12.2026",
+    "onscreen": "скриншот qrcode.com · 05.12.2026",
+    "size": [
+      1970,
+      690
+    ],
+    "description": "официальная страница Denso Wave об уровнях коррекции QR-кода",
+    "cropped_from": "qrcode-ec-full.png"
+  },
+  {
+    "file": "qrcode-ec-levels.jpg",
+    "title": "Error correction feature | QRcode.com | DENSO WAVE",
+    "author": "qrcode.com",
+    "license": "скриншот первоисточника",
+    "source": "https://www.qrcode.com/en/about/error_correction.html",
+    "credit": "скриншот qrcode.com (DENSO WAVE) · 05.12.2026",
+    "onscreen": "скриншот qrcode.com · 05.12.2026",
+    "size": [
+      575,
+      430
+    ],
+    "description": "таблица уровней коррекции L/M/Q/H на официальной странице Denso Wave",
+    "cropped_from": "qrcode-ec-full.png"
+  }
+]

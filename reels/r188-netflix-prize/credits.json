@@ -1,0 +1,32 @@
+[
+  {
+    "file": "np-rules-crop.jpg",
+    "title": "The Netflix Prize Rules (netflixprize.com, снимок архива 01.01.2007)",
+    "author": "netflixprize.com",
+    "license": "скриншот первоисточника",
+    "source": "https://web.archive.org/web/20070101061328/http://www.netflixprize.com:80/rules",
+    "credit": "скриншот netflixprize.com/rules · архив web.archive.org, 2007",
+    "onscreen": "скриншот netflixprize.com/rules · архив web.archive.org, 2007",
+    "size": [
+      1416,
+      774
+    ],
+    "description": "кадр официальной страницы конкурса, без логотипа (вырезка ниже шапки); снято 05.12.2026",
+    "cropped_from": "np-rules.png"
+  },
+  {
+    "file": "np-winner-crop.jpg",
+    "title": "Grand Prize awarded to team BellKor’s Pragmatic Chaos (форум netflixprize.com, снимок архива 23.09.2009)",
+    "author": "netflixprize.com",
+    "license": "скриншот первоисточника",
+    "source": "https://web.archive.org/web/20090923014940/http://www.netflixprize.com//community/viewtopic.php?id=1537",
+    "credit": "скриншот netflixprize.com, форум · архив web.archive.org, 2009",
+    "onscreen": "скриншот netflixprize.com, форум · архив web.archive.org, 2009",
+    "size": [
+      1146,
+      560
+    ],
+    "description": "кадр официальной страницы конкурса, без логотипа (вырезка ниже шапки); снято 05.12.2026",
+    "cropped_from": "np-winner.png"
+  }
+]

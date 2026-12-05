@@ -1,0 +1,61 @@
+[
+  {
+    "file": "northwestern-europe-at-night.jpg",
+    "title": "Northwestern Europe at Night.JPG",
+    "author": "ISS Expedition 28 crew (NASA)",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Northwestern_Europe_at_Night.JPG",
+    "credit": "NASA, МКС · Public domain · Wikimedia Commons · 2011",
+    "onscreen": "NASA, МКС · Public domain · Wikimedia Commons · 2011",
+    "size": [
+      3840,
+      2555
+    ],
+    "description": "Several of the oldest cities of north-western Europe are highlighted in this astronaut photograph from just after midnight (00:25 Greenwich Mean Time) on August 10, 2011. While the landscape is dotted"
+  },
+  {
+    "file": "springer-title.jpg",
+    "title": "A note on two problems in connexion with graphs | Numerische Mathematik | Springer Nature Link",
+    "author": "link.springer.com",
+    "license": "скриншот первоисточника",
+    "source": "https://link.springer.com/article/10.1007/BF01386390",
+    "credit": "скриншот link.springer.com · 05.12.2026",
+    "onscreen": "скриншот link.springer.com · 05.12.2026",
+    "size": [
+      1635,
+      435
+    ],
+    "description": "кадр официальной страницы, с которой взята новость",
+    "cropped_from": "springer-page.png"
+  },
+  {
+    "file": "cacm-cafe.jpg",
+    "title": "An Interview With Edsger W. Dijkstra – Communications of the ACM",
+    "author": "Communications of the ACM",
+    "license": "скриншот первоисточника",
+    "source": "https://web.archive.org/web/20250716115646/https://cacm.acm.org/news/an-interview-with-edsger-w-dijkstra/",
+    "credit": "скриншот cacm.acm.org (копия web.archive.org от 16.07.2025) · 05.12.2026",
+    "onscreen": "скриншот cacm.acm.org (копия web.archive.org от 16.07.2025) · 05.12.2026",
+    "size": [
+      1515,
+      1101
+    ],
+    "description": "кадр официальной страницы, с которой взята новость",
+    "cropped_from": "cacm-page.png"
+  },
+  {
+    "file": "rfc2328-dijkstra.jpg",
+    "title": "",
+    "author": "rfc-editor.org",
+    "license": "скриншот первоисточника",
+    "source": "https://www.rfc-editor.org/rfc/rfc2328.html",
+    "credit": "скриншот rfc-editor.org · RFC 2328 · 05.12.2026",
+    "onscreen": "скриншот rfc-editor.org · RFC 2328 · 05.12.2026",
+    "size": [
+      1110,
+      330
+    ],
+    "description": "кадр официальной страницы, с которой взята новость",
+    "cropped_from": "rfc2328-page.png"
+  }
+]

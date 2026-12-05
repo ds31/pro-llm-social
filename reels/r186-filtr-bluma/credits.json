@@ -1,0 +1,62 @@
+[
+  {
+    "file": "bloom-1970-page1.jpg",
+    "title": "Space/time trade-offs in hash coding with allowable errors (PDF, стр. 1)",
+    "author": "dl.acm.org",
+    "license": "скриншот первоисточника",
+    "source": "https://dl.acm.org/doi/pdf/10.1145/362686.362692",
+    "credit": "скриншот dl.acm.org · 05.12.2026 · кадрирование",
+    "onscreen": "B. H. Bloom, Comm. ACM 13(7), 1970 · скриншот dl.acm.org · 05.12.2026",
+    "size": [
+      2118,
+      2655
+    ],
+    "description": "статья Блума 1970 г. в ACM Digital Library (Free Access), снято в Chrome с окном: обычный безоконный скрипт сайт не пускает",
+    "cropped_from": "acm-bloom-1970-p1.png"
+  },
+  {
+    "file": "rocksdb-bloom-bits.jpg",
+    "title": "RocksDB Bloom Filter · meta/rocksdb Wiki · GitHub",
+    "author": "github.com",
+    "license": "скриншот первоисточника",
+    "source": "https://github.com/meta/rocksdb/wiki/RocksDB-Bloom-Filter",
+    "credit": "скриншот github.com · 05.12.2026 · кадрирование",
+    "onscreen": "скриншот github.com, RocksDB wiki · 05.12.2026",
+    "size": [
+      1860,
+      1680
+    ],
+    "description": "кадр официальной страницы, с которой взята новость",
+    "cropped_from": "rocksdb-bloom-wiki.png"
+  },
+  {
+    "file": "bloom-1970-table.jpg",
+    "title": "Space/time trade-offs in hash coding with allowable errors (PDF, стр. 5)",
+    "author": "dl.acm.org",
+    "license": "скриншот первоисточника",
+    "source": "https://dl.acm.org/doi/pdf/10.1145/362686.362692",
+    "credit": "скриншот dl.acm.org · 05.12.2026 · кадрирование",
+    "onscreen": "B. H. Bloom, Comm. ACM 13(7), 1970 · скриншот dl.acm.org · 05.12.2026",
+    "size": [
+      900,
+      410
+    ],
+    "description": "статья Блума 1970 г. в ACM Digital Library (Free Access), снято в Chrome с окном: обычный безоконный скрипт сайт не пускает",
+    "cropped_from": "acm-bloom-1970-p5.png"
+  },
+  {
+    "file": "bloom-1970-title.jpg",
+    "title": "Space/time trade-offs in hash coding with allowable errors (PDF, стр. 1)",
+    "author": "dl.acm.org",
+    "license": "скриншот первоисточника",
+    "source": "https://dl.acm.org/doi/pdf/10.1145/362686.362692",
+    "credit": "скриншот dl.acm.org · 05.12.2026 · кадрирование",
+    "onscreen": "B. H. Bloom, Comm. ACM 13(7), 1970 · скриншот dl.acm.org · 05.12.2026",
+    "size": [
+      1100,
+      1212
+    ],
+    "description": "статья Блума 1970 г. в ACM Digital Library (Free Access), снято в Chrome с окном: обычный безоконный скрипт сайт не пускает",
+    "cropped_from": "acm-bloom-1970-p1.png"
+  }
+]
