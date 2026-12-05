@@ -1,0 +1,60 @@
+[
+  {
+    "file": "mars-2020-perseverance-launch-nhq202007300016.jpg",
+    "title": "Mars 2020 Perseverance Launch (NHQ202007300016).jpg",
+    "author": "Joel Kowsky",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Mars_2020_Perseverance_Launch_(NHQ202007300016).jpg",
+    "credit": "NASA/Joel Kowsky · Public domain · Wikimedia Commons · 2020",
+    "onscreen": "NASA/Joel Kowsky · Public domain · Wikimedia Commons · 2020",
+    "size": [
+      1600,
+      2366
+    ],
+    "description": "A United Launch Alliance Atlas V rocket with NASA’s Mars 2020 Perseverance rover onboard launches from Space Launch Complex 41, Thursday, July 30, 2020, at Cape Canaveral Air Force Station in Florida. The Perseverance rover is part of NASA’s Mars Exploration Program, a long-term effort of robotic ex"
+  },
+  {
+    "file": "despegue-de-insight-vafb-20180505-ph-jbs01-0012.jpg",
+    "title": "Despegue de InSight (VAFB-20180505-PH JBS01 0012).jpg",
+    "author": "Ben Smegelsky",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Despegue_de_InSight_(VAFB-20180505-PH_JBS01_0012).jpg",
+    "credit": "NASA/Ben Smegelsky · Public domain · Wikimedia Commons · 2018",
+    "onscreen": "NASA/Ben Smegelsky · Public domain · Wikimedia Commons · 2018",
+    "size": [
+      1600,
+      1071
+    ],
+    "description": "A United Launch Alliance Atlas V rocket lifts off from Space Launch Complex 3 at Vandenberg Air Force Base, California, carrying NASA's Interior Exploration using Seismic Investigations, Geodesy and Heat Transport, or InSight, Mars lander. Liftoff was at 4:05 a.m. PDT (7:05 a.m. EDT). The spacecraft"
+  },
+  {
+    "file": "hohmann-title.jpg",
+    "title": "The Attainability of Heavenly Bodies (NASA TT F-44)",
+    "author": "Walter Hohmann (1925), перевод NASA TT F-44 (1960)",
+    "license": "Public domain",
+    "source": "https://archive.org/details/nasa_techdoc_19980230631",
+    "credit": "W. Hohmann, 1925 · перевод NASA TT F-44, 1960 · Public domain · archive.org",
+    "onscreen": "W. Hohmann, 1925 · перевод NASA TT F-44, 1960 · Public domain · archive.org",
+    "size": [
+      2280,
+      1110
+    ],
+    "description": "скан перевода NASA 1960 г. книги Гомана 1925 г.; archive.org rights: Public Domain; скриншот страницы-скана 05.12.2026, титульный лист без эмблемы NASA",
+    "cropped_from": "hohmann-f44-title.png"
+  },
+  {
+    "file": "hohmann-fig25.jpg",
+    "title": "The Attainability of Heavenly Bodies (NASA TT F-44)",
+    "author": "Walter Hohmann (1925), перевод NASA TT F-44 (1960)",
+    "license": "Public domain",
+    "source": "https://archive.org/details/nasa_techdoc_19980230631",
+    "credit": "W. Hohmann, 1925 · перевод NASA TT F-44, 1960 · Public domain · archive.org",
+    "onscreen": "W. Hohmann, 1925 · перевод NASA TT F-44, 1960 · Public domain · archive.org",
+    "size": [
+      820,
+      940
+    ],
+    "description": "скан перевода NASA 1960 г. книги Гомана 1925 г.; archive.org rights: Public Domain; скриншот страницы-скана 05.12.2026, рисунок 25, с. 79",
+    "cropped_from": "hohmann-f44-p79.png"
+  }
+]
