@@ -1,0 +1,60 @@
+[
+  {
+    "file": "the-earth-seen-from-apollo-17.jpg",
+    "title": "The Earth seen from Apollo 17.jpg",
+    "author": "NASA/Apollo 17 crew",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:The_Earth_seen_from_Apollo_17.jpg",
+    "credit": "NASA · Public domain · Wikimedia Commons · 1972",
+    "onscreen": "NASA · Public domain · Wikimedia Commons · 1972",
+    "size": [
+      1600,
+      1601
+    ],
+    "description": "\" The Blue Marble \" is a famous photograph of the Earth taken on December 7, 1972, by the crew of the Apollo 17 spacecraft en route to the Moon at a distance of about 29,400 kilometres (18,300 mi). It shows Africa , Antarctica , and the Arabian Peninsula ."
+  },
+  {
+    "file": "dessins-de-hilbert-de-sa-courbe-remplissante.jpg",
+    "title": "Dessins de Hilbert de sa courbe remplissante.png",
+    "author": "David Hilbert, Mathematische Annalen 38 (1891)",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Dessins_de_Hilbert_de_sa_courbe_remplissante.png",
+    "credit": "D. Hilbert, Math. Annalen, 1891 · Public domain · Wikimedia Commons",
+    "onscreen": "D. Hilbert, Math. Annalen, 1891 · Public domain · Wikimedia Commons",
+    "size": [
+      730,
+      300
+    ],
+    "description": "Extrait de l'article original de Hilbert"
+  },
+  {
+    "file": "s2-curve-globe.jpg",
+    "title": "S2 Cells | S2Geometry",
+    "author": "s2geometry.io",
+    "license": "скриншот первоисточника",
+    "source": "https://s2geometry.io/devguide/s2cell_hierarchy",
+    "credit": "скриншот s2geometry.io · 05.12.2026 · кадрирование",
+    "onscreen": "скриншот s2geometry.io · 05.12.2026 · кадр",
+    "size": [
+      1147,
+      994
+    ],
+    "description": "кадр официальной страницы, с которой взята новость",
+    "cropped_from": "s2-curve.png"
+  },
+  {
+    "file": "s2-hawaii-cells.jpg",
+    "title": "S2 Cells | S2Geometry",
+    "author": "s2geometry.io",
+    "license": "скриншот первоисточника",
+    "source": "https://s2geometry.io/devguide/s2cell_hierarchy",
+    "credit": "скриншот s2geometry.io · 05.12.2026 · кадрирование",
+    "onscreen": "скриншот s2geometry.io · 05.12.2026 · кадр",
+    "size": [
+      1265,
+      894
+    ],
+    "description": "кадр официальной страницы, с которой взята новость",
+    "cropped_from": "s2-hawaii.png"
+  }
+]
