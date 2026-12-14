@@ -1,0 +1,31 @@
+[
+  {
+    "file": "charas-1678-index.jpg",
+    "title": "The index - page beginning Emmets, their distillation 112 Wellcome L0041067.jpg",
+    "author": "Moyse Charas, The Royal Pharmacopoea (London, 1678); скан — Wellcome Collection",
+    "license": "CC BY 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:The_index_-_page_beginning_Emmets,_their_distillation_112_Wellcome_L0041067.jpg",
+    "credit": "Wellcome Collection · CC BY 4.0 · Wikimedia Commons · книга 1678",
+    "onscreen": "Wellcome Collection · CC BY 4.0 · Wikimedia Commons · книга 1678",
+    "size": [
+      1920,
+      2972
+    ],
+    "description": "Указатель (The Index) из книги M. Charas «The royal pharmacopoea», London: J. Starkey and M. Pitt, 1678. Wellcome Library EPB 17380/D, фото L0041067"
+  },
+  {
+    "file": "lucene-inverted-index.jpg",
+    "title": "org.apache.lucene.codecs.lucene104 (Lucene 10.6.1 core API)",
+    "author": "lucene.apache.org",
+    "license": "скриншот первоисточника",
+    "source": "https://lucene.apache.org/core/10_6_1/core/org/apache/lucene/codecs/lucene104/package-summary.html",
+    "credit": "скриншот lucene.apache.org · 14.12.2026 · кадр",
+    "onscreen": "скриншот lucene.apache.org · 14.12.2026 · кадр",
+    "size": [
+      860,
+      330
+    ],
+    "description": "Apache Lucene 10.6.1, Index File Formats, раздел «Inverted Indexing»; вырезка из screenshots/lucene-inverted-full.png",
+    "cropped_from": "../../screenshots/lucene-inverted-full.png"
+  }
+]

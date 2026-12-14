@@ -1,0 +1,59 @@
+[
+  {
+    "file": "portrait-of-jupiter-from-cassini.jpg",
+    "title": "Portrait of Jupiter from Cassini.jpg",
+    "author": "NASA/JPL/Space Science Institute",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Portrait_of_Jupiter_from_Cassini.jpg",
+    "credit": "NASA/JPL/Space Science Institute · Public domain · Wikimedia Commons · 2000",
+    "onscreen": "NASA/JPL/Space Science Institute · Public domain · Wikimedia Commons · 2000",
+    "size": [
+      1600,
+      2000
+    ],
+    "description": "Jupiter as seen by the space probe \"Cassini\". This is the most detailed global color portrait of Jupiter ever assembled. It is produced from several high resolution images taken a little more than a day before Cassini's closest approach to Jupiter."
+  },
+  {
+    "file": "cassini-huygens-launch.jpg",
+    "title": "Cassini-Huygens launch.jpg",
+    "author": "NASA",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Cassini-Huygens_launch.jpg",
+    "credit": "NASA · Public domain · Wikimedia Commons · 1997",
+    "onscreen": "NASA · Public domain · Wikimedia Commons · 1997",
+    "size": [
+      1600,
+      2399
+    ],
+    "description": "A seven-year journey to the ringed planet Saturn begins with the liftoff of a Titan IVB/Centaur carrying the Cassini orbiter and its attached Huygens probe. Launch occurred at 4:43 a.m. EDT, October 15, 1997 from Launch Complex 40 on Cape Canaveral Air Station. After a 2.2-billion mile journey that "
+  },
+  {
+    "file": "saturn-during-equinox.jpg",
+    "title": "Saturn during Equinox.jpg",
+    "author": "NASA/JPL/Space Science Institute",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Saturn_during_Equinox.jpg",
+    "credit": "NASA/JPL/Space Science Institute · Public domain · Wikimedia Commons · 2008",
+    "onscreen": "NASA/JPL/Space Science Institute · Public domain · Wikimedia Commons · 2008",
+    "size": [
+      1600,
+      775
+    ],
+    "description": "This natural color view of the planet Saturn was created from images collected shortly after Cassini began its extended Equinox Mission in July 2008. (Saturn actually reached equinox on August 11, 2009.)"
+  },
+  {
+    "file": "nasa-cassini-trajectory.jpg",
+    "title": "Cassini Interplanetary Trajectory (NASA Science, 17.12.2004)",
+    "author": "NASA/JPL",
+    "license": "скриншот первоисточника",
+    "source": "https://science.nasa.gov/resource/interplanetary-trajectory/",
+    "credit": "NASA/JPL · скриншот science.nasa.gov · 14.12.2026",
+    "onscreen": "NASA/JPL · скриншот science.nasa.gov · 14.12.2026",
+    "size": [
+      2188,
+      1592
+    ],
+    "description": "официальная схема трассы «Кассини» со страницы NASA Science; скриншот 14.12.2026, вырезана только картинка без шапки сайта и эмблемы NASA",
+    "cropped_from": "nasa-cassini-trajectory-page.png"
+  }
+]

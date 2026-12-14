@@ -1,0 +1,76 @@
+[
+  {
+    "file": "broombridge3.jpg",
+    "title": "Broombridge3.jpg",
+    "author": "Wisher (en.wikipedia)",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Broombridge3.jpg",
+    "credit": "Wisher · Public domain · Wikimedia Commons · 2005",
+    "onscreen": "Wisher · Public domain · Wikimedia Commons · 2005",
+    "size": [
+      1600,
+      1067
+    ],
+    "description": "мост Брум через Королевский канал, Дублин, снимок 05.2005"
+  },
+  {
+    "file": "plaque-cover.jpg",
+    "title": "Broombridge Hamilton Plaque.jpg",
+    "author": "Brendan Ward",
+    "license": "CC0",
+    "source": "https://commons.wikimedia.org/wiki/File:Broombridge_Hamilton_Plaque.jpg",
+    "credit": "Brendan Ward · CC0 · Wikimedia Commons · 2022",
+    "onscreen": "Brendan Ward · CC0 · Wikimedia Commons · 2022",
+    "size": [
+      1190,
+      1270
+    ],
+    "description": "табличка на мосту Брум (Дублин), снимок 27.07.2022; вырезка без бронзового медальона с портретом",
+    "cropped_from": "broombridge-hamilton-plaque.jpg"
+  },
+  {
+    "file": "plaque-wide.jpg",
+    "title": "Broombridge Hamilton Plaque.jpg",
+    "author": "Brendan Ward",
+    "license": "CC0",
+    "source": "https://commons.wikimedia.org/wiki/File:Broombridge_Hamilton_Plaque.jpg",
+    "credit": "Brendan Ward · CC0 · Wikimedia Commons · 2022",
+    "onscreen": "Brendan Ward · CC0 · Wikimedia Commons · 2022",
+    "size": [
+      1180,
+      830
+    ],
+    "description": "табличка на мосту Брум (Дублин), снимок 27.07.2022; вырезка без бронзового медальона с портретом",
+    "cropped_from": "broombridge-hamilton-plaque.jpg"
+  },
+  {
+    "file": "philmag-1844-p10.jpg",
+    "title": "Hamilton W. R. On Quaternions. Philosophical Magazine, 3rd ser., vol. 25, July 1844, p. 10",
+    "author": "Philosophical Magazine (1844), скан Internet Archive",
+    "license": "Public domain",
+    "source": "https://archive.org/details/londonedinburghp25lond/page/10",
+    "credit": "Phil. Mag. 1844, с. 10 · Public domain · Internet Archive",
+    "onscreen": "Phil. Mag. 1844, с. 10 · Public domain · Internet Archive",
+    "size": [
+      2700,
+      1360
+    ],
+    "description": "скан статьи Гамильтона 1844 года; снят как изображение страницы archive.org 14.12.2026, вырезка",
+    "cropped_from": "philmag-1844-n23-full.png"
+  },
+  {
+    "file": "philmag-1844-p11.jpg",
+    "title": "Hamilton W. R. On Quaternions. Philosophical Magazine, 3rd ser., vol. 25, July 1844, p. 11",
+    "author": "Philosophical Magazine (1844), скан Internet Archive",
+    "license": "Public domain",
+    "source": "https://archive.org/details/londonedinburghp25lond/page/11",
+    "credit": "Phil. Mag. 1844, с. 11 · Public domain · Internet Archive",
+    "onscreen": "Phil. Mag. 1844, с. 11 · Public domain · Internet Archive",
+    "size": [
+      2800,
+      710
+    ],
+    "description": "скан статьи Гамильтона 1844 года; снят как изображение страницы archive.org 14.12.2026, вырезка",
+    "cropped_from": "philmag-1844-n24-full.png"
+  }
+]

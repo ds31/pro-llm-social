@@ -1,0 +1,62 @@
+[
+  {
+    "file": "pr1999-fig2-cover.jpg",
+    "title": "The PageRank Citation Ranking: Bringing Order to the Web — Figure 2: Simplified PageRank Calculation",
+    "author": "L. Page, S. Brin, R. Motwani, T. Winograd · Stanford InfoLab",
+    "license": "скриншот первоисточника",
+    "source": "http://ilpubs.stanford.edu:8090/422/1/1999-66.pdf",
+    "credit": "скриншот PDF Stanford InfoLab · копия web.archive.org · 14.12.2026",
+    "onscreen": "скриншот PDF Stanford InfoLab · копия web.archive.org · 14.12.2026",
+    "size": [1000, 1100],
+    "description": "рис. 2 со с. 4 технического отчёта (PDF отрисован pdftoppm, 200 dpi), снизу добавлено белое поле под формат обложки; сервер ilpubs отвечал 500, PDF взят из web.archive.org (снимок 31.12.2024) по тому же адресу",
+    "cropped_from": "screenshots/pr1999-p-04.png"
+  },
+  {
+    "file": "pr1999-fig2.jpg",
+    "title": "The PageRank Citation Ranking: Bringing Order to the Web — Figure 2: Simplified PageRank Calculation",
+    "author": "L. Page, S. Brin, R. Motwani, T. Winograd · Stanford InfoLab",
+    "license": "скриншот первоисточника",
+    "source": "http://ilpubs.stanford.edu:8090/422/1/1999-66.pdf",
+    "credit": "скриншот PDF Stanford InfoLab · копия web.archive.org · 14.12.2026",
+    "onscreen": "скриншот PDF Stanford InfoLab · копия web.archive.org · 14.12.2026",
+    "size": [910, 820],
+    "description": "рис. 2 со с. 4 технического отчёта, вырезка",
+    "cropped_from": "screenshots/pr1999-p-04.png"
+  },
+  {
+    "file": "pr1999-title.jpg",
+    "title": "The PageRank Citation Ranking: Bringing Order to the Web — первая страница",
+    "author": "L. Page, S. Brin, R. Motwani, T. Winograd · Stanford InfoLab",
+    "license": "скриншот первоисточника",
+    "source": "http://ilpubs.stanford.edu:8090/422/1/1999-66.pdf",
+    "credit": "скриншот PDF Stanford InfoLab · копия web.archive.org · 14.12.2026",
+    "onscreen": "скриншот PDF Stanford InfoLab · копия web.archive.org · 14.12.2026",
+    "size": [1160, 750],
+    "description": "заголовок, дата 29.01.1998 и аннотация со с. 1 технического отчёта",
+    "cropped_from": "screenshots/pr1999-p-01.png"
+  },
+  {
+    "file": "bp1998-title.jpg",
+    "title": "The Anatomy of a Large-Scale Hypertextual Web Search Engine",
+    "author": "S. Brin, L. Page · Stanford University",
+    "license": "скриншот первоисточника",
+    "source": "http://infolab.stanford.edu/~backrub/google.html",
+    "credit": "скриншот infolab.stanford.edu · копия web.archive.org · 14.12.2026",
+    "onscreen": "скриншот infolab.stanford.edu · копия web.archive.org · 14.12.2026",
+    "size": [1400, 610],
+    "description": "заголовок и начало аннотации; сервер infolab недоступен из сети сборки, страница открыта по копии web.archive.org (снимок 30.12.2024, режим id_ без панели архива)",
+    "cropped_from": "screenshots/bp1998-full.png"
+  },
+  {
+    "file": "google-pagerank.jpg",
+    "title": "A guide to Google Search ranking systems — Link analysis systems and PageRank",
+    "author": "Google Search Central",
+    "license": "скриншот первоисточника",
+    "source": "https://developers.google.com/search/docs/appearance/ranking-systems-guide",
+    "credit": "скриншот developers.google.com · 14.12.2026",
+    "onscreen": "скриншот developers.google.com · 14.12.2026",
+    "size": [1400, 470],
+    "description": "абзац о PageRank, без шапки сайта и логотипа; страница обновлена 2026-12-01",
+    "cropped_from": "screenshots/google-ranking-guide.png"
+  }
+]

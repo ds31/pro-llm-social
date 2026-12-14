@@ -1,0 +1,31 @@
+[
+  {
+    "file": "belted-kingfisher-49317227278.jpg",
+    "title": "Belted kingfisher (49317227278).jpg",
+    "author": "Michael Schramm / U.S. Fish and Wildlife Service",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Belted_kingfisher_(49317227278).jpg",
+    "credit": "M. Schramm / USFWS · Public domain · Wikimedia Commons · 2020",
+    "onscreen": "M. Schramm / USFWS · Public domain · Wikimedia Commons · 2020",
+    "size": [
+      1536,
+      2048
+    ],
+    "description": "Belted kingfisher at Ohio River Islands National Wildlife Refuge. Credit: Michael Schramm/USFWS"
+  },
+  {
+    "file": "kingfisher-head-q4.jpg",
+    "title": "Belted kingfisher (49317227278).jpg — фрагмент 448×448, пересжат в JPEG с качеством 4 (Pillow)",
+    "author": "Michael Schramm / U.S. Fish and Wildlife Service; сжатие — pro-llm",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Belted_kingfisher_(49317227278).jpg",
+    "credit": "M. Schramm / USFWS · Public domain · фрагмент, сжат мной",
+    "onscreen": "M. Schramm / USFWS · Public domain · фрагмент, сжат мной",
+    "size": [
+      448,
+      448
+    ],
+    "description": "фрагмент x 640–1088, y 448–896 исходного файла; нарочно пересжат слишком сильно, чтобы показать блоки 8×8",
+    "cropped_from": "belted-kingfisher-49317227278.jpg"
+  }
+]

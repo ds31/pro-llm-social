@@ -1,0 +1,65 @@
+[
+  {
+    "file": "oscilloscope-screen.jpg",
+    "title": "Triangular wave and square wave on oscilloscope screen.jpg",
+    "author": "User:Xato",
+    "license": "CC0",
+    "source": "https://commons.wikimedia.org/wiki/File:Triangular_wave_and_square_wave_on_oscilloscope_screen.jpg",
+    "credit": "Xato · CC0 · Wikimedia Commons · 2008",
+    "onscreen": "Xato · CC0 · Wikimedia Commons · 2008",
+    "size": [
+      1160,
+      975
+    ],
+    "description": "Oscilloscope screen showing a triangle signal and a rectangular signal. The oscilloscope used is an analog model Tektronix 2235A.",
+    "cropped_from": "triangular-wave-and-square-wave-on-oscillos-6e53f9.jpg"
+  },
+  {
+    "file": "fourier-1822-titul-crop.jpg",
+    "title": "Fourier - Théorie analytique de la chaleur, 1822.djvu",
+    "author": "Joseph Fourier (1822)",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Fourier_-_Th%C3%A9orie_analytique_de_la_chaleur,_1822.djvu",
+    "credit": "Fourier 1822 · Public domain · Wikimedia Commons",
+    "onscreen": "Fourier 1822 · Public domain · Wikimedia Commons",
+    "size": [
+      1500,
+      1650
+    ],
+    "description": "",
+    "page": 9,
+    "cropped_from": "fourier-1822-titul.jpg"
+  },
+  {
+    "file": "fourier-1822-art178.jpg",
+    "title": "Fourier - Théorie analytique de la chaleur, 1822.djvu",
+    "author": "Joseph Fourier (1822)",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Fourier_-_Th%C3%A9orie_analytique_de_la_chaleur,_1822.djvu",
+    "credit": "Fourier 1822 · Public domain · Wikimedia Commons",
+    "onscreen": "Fourier 1822 · Public domain · Wikimedia Commons",
+    "size": [
+      1300,
+      675
+    ],
+    "description": "",
+    "page": 208,
+    "cropped_from": "fourier-1822-p176.jpg"
+  },
+  {
+    "file": "fourier-1822-art178-end.jpg",
+    "title": "Fourier - Théorie analytique de la chaleur, 1822.djvu",
+    "author": "Joseph Fourier (1822)",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Fourier_-_Th%C3%A9orie_analytique_de_la_chaleur,_1822.djvu",
+    "credit": "Fourier 1822 · Public domain · Wikimedia Commons",
+    "onscreen": "Fourier 1822 · Public domain · Wikimedia Commons",
+    "size": [
+      1300,
+      205
+    ],
+    "description": "",
+    "page": 208,
+    "cropped_from": "fourier-1822-p176.jpg"
+  }
+]
