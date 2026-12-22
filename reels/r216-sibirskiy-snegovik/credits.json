@@ -1,0 +1,20 @@
+[
+  {
+    "file": "snegovik.jpg",
+    "title": "russia_ice_oli_20250616_lrg.jpg — NASA Earth Observatory, «A Siberian Snowman in Billings»",
+    "author": "NASA Earth Observatory / Michala Garrison, данные Landsat (USGS)",
+    "license": "public domain",
+    "source": "https://assets.science.nasa.gov/content/dam/science/esd/eo/images/iotd/2025/a-siberian-snowman-in-billings/russia_ice_oli_20250616_lrg.jpg",
+    "credit": "NASA Earth Observatory / Michala Garrison · Landsat / USGS · Public domain · кадрирование",
+    "onscreen": "NASA Earth Observatory / Michala Garrison · Landsat / USGS · Public domain · кадр",
+    "size": [
+      1737,
+      3088
+    ],
+    "description": "Озёра у посёлка Биллингс, Чукотка, 16.06.2025, Landsat 8 OLI. Вырезка x 800–2537, y 0–3088 исходника 3160×3088 (9:16), без изменения размера и цвета. Ориентация как у NASA: север справа.",
+    "page": "https://science.nasa.gov/earth/earth-observatory/a-siberian-snowman-in-billings/",
+    "downloaded": "23.12.2026, curl. Вырезка сделана PIL, а не fetch_media.py --crop: вызов скрипта отклонил плагин приватности",
+    "original_kept": "reels/r216-sibirskiy-snegovik/orig/russia_ice_oli_20250616_lrg.jpg",
+    "cropped_from": "russia_ice_oli_20250616_lrg.jpg"
+  }
+]

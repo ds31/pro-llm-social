@@ -1,0 +1,38 @@
+[
+  {
+    "file": "vulkan-oblaka.jpg",
+    "title": "shivelyuchcloud_oli2_20261108_lrg.jpg — NASA Earth Observatory, «Shivelyuch Socked In»",
+    "author": "NASA Earth Observatory / Lauren Dauphin, данные Landsat (USGS)",
+    "license": "public domain",
+    "source": "https://assets.science.nasa.gov/content/dam/science/esd/eo/images/iotd/2026/shivelyuch-socked-in/shivelyuchcloud_oli2_20261108_lrg.jpg",
+    "credit": "NASA Earth Observatory / Lauren Dauphin · Landsat 9 / USGS · Public domain · кадрирование",
+    "onscreen": "NASA Earth Observatory / Lauren Dauphin · Landsat 9 / USGS · Public domain · кадр",
+    "size": [
+      1350,
+      2400
+    ],
+    "description": "Вулкан Шивелуч (Камчатка) над слоем облаков, 08.11.2026, Landsat 9 OLI. Вырезка x 1261–2611, y 350–2750 исходника 4166×2777 (9:16), цвет и размер без изменений; совмещена со снимком 23.04.2026: сдвиг (476, 285) точек, масштаб одинаковый.",
+    "page": "https://science.nasa.gov/earth/earth-observatory/shivelyuch-socked-in/",
+    "downloaded": "23.12.2026, curl, ссылка в разделе Downloads страницы; права NASA: nasa.gov/nasa-brand-center/images-and-media, данные Landsat — USGS",
+    "original_kept": "reels/r215-shiveluch/orig/shivelyuchcloud_oli2_20261108_lrg.jpg",
+    "cropped_from": "shivelyuchcloud_oli2_20261108_lrg.jpg"
+  },
+  {
+    "file": "vulkan-yasno.jpg",
+    "title": "shiveluch_oli2_20260423_lrg.jpg — NASA Earth Observatory, «Melting Snow Off Shivelyuch»",
+    "author": "NASA Earth Observatory / Lauren Dauphin, данные Landsat (USGS)",
+    "license": "public domain",
+    "source": "https://assets.science.nasa.gov/content/dam/science/esd/eo/images/iotd/2026/melting-snow-off-shivelyuch/shiveluch_oli2_20260423_lrg.jpg",
+    "credit": "NASA Earth Observatory / Lauren Dauphin · Landsat 9 / USGS · Public domain · кадрирование",
+    "onscreen": "NASA Earth Observatory / Lauren Dauphin · Landsat 9 / USGS · Public domain · кадр",
+    "size": [
+      1350,
+      2400
+    ],
+    "description": "Вулкан Шивелуч без облаков, 23.04.2026, Landsat 9 OLI. Вырезка x 785–2135, y 65–2465 исходника 3402×3188 (9:16), цвет и размер без изменений; то же место, что на снимке 08.11.2026.",
+    "page": "https://science.nasa.gov/earth/earth-observatory/melting-snow-off-shivelyuch/",
+    "downloaded": "23.12.2026, curl, ссылка в разделе Downloads страницы; права NASA: nasa.gov/nasa-brand-center/images-and-media, данные Landsat — USGS",
+    "original_kept": "reels/r215-shiveluch/orig/shiveluch_oli2_20260423_lrg.jpg",
+    "cropped_from": "shiveluch_oli2_20260423_lrg.jpg"
+  }
+]

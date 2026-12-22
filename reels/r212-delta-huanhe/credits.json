@@ -1,0 +1,38 @@
+[
+  {
+    "file": "delta-1989.jpg",
+    "title": "yellowriverwoc_tm4_198944_lrg.jpg — NASA Earth Observatory, «World of Change: Yellow River Delta»",
+    "author": "NASA Earth Observatory, данные Landsat (NASA/USGS)",
+    "license": "public domain",
+    "credit": "NASA Earth Observatory · Landsat (NASA/USGS) · Public domain · кадрирование",
+    "onscreen": "NASA Earth Observatory · Landsat (NASA/USGS) · Public domain · кадр",
+    "source": "https://assets.science.nasa.gov/content/dam/science/esd/eo/woc/images/yellow_river/yellowriverwoc_tm4_198944_lrg.jpg",
+    "size": [
+      763,
+      1357
+    ],
+    "description": "Дельта Хуанхэ, 13.02.1989 («February 13, 1989» на странице «All Images»). Естественные цвета («natural-color images from Landsat satellites»). Вырезка x 480–1243, y 0–1357 исходника 1628×1357, без изменения размера и цвета; исходники одного размера и совмещены.",
+    "page": "https://science.nasa.gov/earth/earth-observatory/world-of-change/yellow-river-delta/",
+    "downloaded": "23.12.2026, curl; на странице у снимков автор не назван; права — NASA: «generally are not subject to copyright in the United States» (nasa.gov/nasa-brand-center/images-and-media), данные Landsat — USGS",
+    "original_kept": "reels/r212-delta-huanhe/orig/yellowriverwoc_tm4_198944_lrg.jpg",
+    "cropped_from": "yellowriverwoc_tm4_198944_lrg.jpg"
+  },
+  {
+    "file": "delta-2020.jpg",
+    "title": "yellowriverwoc_oli_2020298_lrg.jpg — NASA Earth Observatory, «World of Change: Yellow River Delta»",
+    "author": "NASA Earth Observatory, данные Landsat (NASA/USGS)",
+    "license": "public domain",
+    "credit": "NASA Earth Observatory · Landsat (NASA/USGS) · Public domain · кадрирование",
+    "onscreen": "NASA Earth Observatory · Landsat (NASA/USGS) · Public domain · кадр",
+    "source": "https://assets.science.nasa.gov/content/dam/science/esd/eo/woc/images/yellow_river/yellowriverwoc_oli_2020298_lrg.jpg",
+    "size": [
+      763,
+      1357
+    ],
+    "description": "Дельта Хуанхэ, 24.10.2020 («October 24, 2020» на странице «All Images»). Естественные цвета («natural-color images from Landsat satellites»). Вырезка x 480–1243, y 0–1357 исходника 1628×1357, без изменения размера и цвета; исходники одного размера и совмещены.",
+    "page": "https://science.nasa.gov/earth/earth-observatory/world-of-change/yellow-river-delta/",
+    "downloaded": "23.12.2026, curl; на странице у снимков автор не назван; права — NASA: «generally are not subject to copyright in the United States» (nasa.gov/nasa-brand-center/images-and-media), данные Landsat — USGS",
+    "original_kept": "reels/r212-delta-huanhe/orig/yellowriverwoc_oli_2020298_lrg.jpg",
+    "cropped_from": "yellowriverwoc_oli_2020298_lrg.jpg"
+  }
+]

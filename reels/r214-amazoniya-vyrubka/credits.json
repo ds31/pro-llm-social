@@ -1,0 +1,38 @@
+[
+  {
+    "file": "les-2000.jpg",
+    "title": "amazon_deforestation_20000730_lrg.jpg — NASA Earth Observatory, «World of Change: Amazon Deforestation»",
+    "author": "NASA Earth Observatory, данные MODIS / Terra",
+    "license": "public domain",
+    "source": "https://assets.science.nasa.gov/content/dam/science/esd/eo/woc/images/amazon/amazon_deforestation_20000730_lrg.jpg",
+    "credit": "NASA Earth Observatory · MODIS / Terra · Public domain · кадрирование",
+    "onscreen": "NASA Earth Observatory · MODIS / Terra · Public domain · кадр",
+    "size": [
+      594,
+      1056
+    ],
+    "description": "Штат Рондония, Бразилия, 30.07.2000 («July 30, 2000» на странице «All Images»), прибор MODIS спутника Terra. Вырезка x 872–1466, y 613–1669 исходника 3836×3000 (9:16), без изменения размера и цвета; снимки совмещены: 2000 год сдвинут относительно 2012-го на 3 точки по вертикали.",
+    "page": "https://science.nasa.gov/earth/earth-observatory/world-of-change/amazon-deforestation/",
+    "downloaded": "23.12.2026, curl, ссылка «Download large image» со страницы «All Images» серии; вырезка сделана локально через PIL (не fetch_media.py --crop); права — nasa.gov/nasa-brand-center/images-and-media",
+    "original_kept": "reels/r214-amazoniya-vyrubka/orig/amazon_deforestation_20000730_lrg.jpg",
+    "cropped_from": "amazon_deforestation_20000730_lrg.jpg"
+  },
+  {
+    "file": "les-2012.jpg",
+    "title": "amazon_deforestation_20120718_lrg.jpg — NASA Earth Observatory, «World of Change: Amazon Deforestation»",
+    "author": "NASA Earth Observatory, данные MODIS / Terra",
+    "license": "public domain",
+    "source": "https://assets.science.nasa.gov/content/dam/science/esd/eo/woc/images/amazon/amazon_deforestation_20120718_lrg.jpg",
+    "credit": "NASA Earth Observatory · MODIS / Terra · Public domain · кадрирование",
+    "onscreen": "NASA Earth Observatory · MODIS / Terra · Public domain · кадр",
+    "size": [
+      594,
+      1056
+    ],
+    "description": "Штат Рондония, Бразилия, 18.07.2012 («July 18, 2012» на странице «All Images»), прибор MODIS спутника Terra. Вырезка x 872–1466, y 610–1666 исходника 3836×3000 (9:16), без изменения размера и цвета; снимки совмещены: 2000 год сдвинут относительно 2012-го на 3 точки по вертикали.",
+    "page": "https://science.nasa.gov/earth/earth-observatory/world-of-change/amazon-deforestation/",
+    "downloaded": "23.12.2026, curl, ссылка «Download large image» со страницы «All Images» серии; вырезка сделана локально через PIL (не fetch_media.py --crop); права — nasa.gov/nasa-brand-center/images-and-media",
+    "original_kept": "reels/r214-amazoniya-vyrubka/orig/amazon_deforestation_20120718_lrg.jpg",
+    "cropped_from": "amazon_deforestation_20120718_lrg.jpg"
+  }
+]

@@ -1,0 +1,38 @@
+[
+  {
+    "file": "padma-1988.jpg",
+    "title": "padma_tm5_1988002_lrg.jpg — NASA Earth Observatory, «World of Change: Padma River»",
+    "author": "NASA Earth Observatory, данные Landsat (USGS)",
+    "license": "public domain",
+    "source": "https://assets.science.nasa.gov/content/dam/science/esd/eo/woc/images/padma/padma_tm5_1988002_lrg.jpg",
+    "credit": "NASA Earth Observatory · Landsat / USGS · Public domain · кадрирование",
+    "onscreen": "NASA Earth Observatory · Landsat / USGS · Public domain · кадр",
+    "size": [
+      1350,
+      2400
+    ],
+    "description": "Река Падма (Бангладеш), 02.01.1988 («January 2, 1988» на странице «All Images»), Landsat 5 TM. Цвета как опубликовано NASA («a combination of shortwave infrared, near infrared, and visible light to highlight differences between land and water»), без изменений. Вырезка x 350–1700, y 0–2400 исходника 4283×4284 (9:16), одна и та же на обоих снимках, без изменения размера и цвета.",
+    "page": "https://science.nasa.gov/earth/earth-observatory/world-of-change/padma-river/",
+    "downloaded": "23.12.2026, curl, ссылка «Download large image» со страницы «All Images» серии; права: nasa.gov/nasa-brand-center/images-and-media («generally are not subject to copyright in the United States»)",
+    "original_kept": "reels/r213-reka-padma/orig/padma_tm5_1988002_lrg.jpg",
+    "cropped_from": "padma_tm5_1988002_lrg.jpg"
+  },
+  {
+    "file": "padma-2018.jpg",
+    "title": "padma_oli_2018020_lrg.jpg — NASA Earth Observatory, «World of Change: Padma River»",
+    "author": "NASA Earth Observatory, данные Landsat (USGS)",
+    "license": "public domain",
+    "source": "https://assets.science.nasa.gov/content/dam/science/esd/eo/woc/images/padma/padma_oli_2018020_lrg.jpg",
+    "credit": "NASA Earth Observatory · Landsat / USGS · Public domain · кадрирование",
+    "onscreen": "NASA Earth Observatory · Landsat / USGS · Public domain · кадр",
+    "size": [
+      1350,
+      2400
+    ],
+    "description": "Река Падма (Бангладеш), 20.01.2018 («January 20, 2018» на странице «All Images»), Landsat 8 OLI. Цвета как опубликовано NASA («a combination of shortwave infrared, near infrared, and visible light to highlight differences between land and water»), без изменений. Вырезка x 350–1700, y 0–2400 исходника 4283×4284 (9:16), одна и та же на обоих снимках, без изменения размера и цвета.",
+    "page": "https://science.nasa.gov/earth/earth-observatory/world-of-change/padma-river/",
+    "downloaded": "23.12.2026, curl, ссылка «Download large image» со страницы «All Images» серии; права: nasa.gov/nasa-brand-center/images-and-media («generally are not subject to copyright in the United States»)",
+    "original_kept": "reels/r213-reka-padma/orig/padma_oli_2018020_lrg.jpg",
+    "cropped_from": "padma_oli_2018020_lrg.jpg"
+  }
+]
