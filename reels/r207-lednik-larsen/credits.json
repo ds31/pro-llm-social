@@ -1,0 +1,38 @@
+[
+  {
+    "file": "larsen-yanv.jpg",
+    "title": "larsenb_tmo_20020131_lrg.jpg — NASA Earth Observatory, «World of Change: Collapse of the Larsen-B Ice Shelf»",
+    "author": "NASA Earth Observatory, данные MODIS / Terra (NASA)",
+    "license": "public domain",
+    "source": "https://assets.science.nasa.gov/content/dam/science/esd/eo/woc/images/larsenb/larsenb_tmo_20020131_lrg.jpg",
+    "credit": "NASA Earth Observatory · MODIS / Terra · Public domain · кадрирование",
+    "onscreen": "NASA Earth Observatory · MODIS / Terra · Public domain · кадр",
+    "size": [
+      900,
+      1600
+    ],
+    "description": "Шельфовый ледник Ларсен Б, Антарктический полуостров, 31.01.2002, MODIS на спутнике Terra. До распада: ровный лёд с рядами голубых точек — луж талой воды. Цвета без изменений. Вырезка x 430–1330, y 0–1600 исходника 1600×1600 (9:16), без изменения размера и цвета; та же вырезка у снимка 07.03.2002.",
+    "page": "https://science.nasa.gov/earth/earth-observatory/world-of-change/larsen-b/",
+    "downloaded": "23.12.2026, curl, «Download large image» со страницы …/larsen-b/all-images/ (JPEG 1600×1600); NASA: «generally are not subject to copyright in the United States», «NASA should be acknowledged as the source of the material» (nasa.gov/nasa-brand-center/images-and-media)",
+    "original_kept": "reels/r207-lednik-larsen/orig/larsenb_tmo_20020131_lrg.jpg",
+    "cropped_from": "larsenb_tmo_20020131_lrg.jpg"
+  },
+  {
+    "file": "larsen-mart.jpg",
+    "title": "larsenb_tmo_20020307_lrg.jpg — NASA Earth Observatory, «World of Change: Collapse of the Larsen-B Ice Shelf»",
+    "author": "NASA Earth Observatory, данные MODIS / Terra (NASA)",
+    "license": "public domain",
+    "source": "https://assets.science.nasa.gov/content/dam/science/esd/eo/woc/images/larsenb/larsenb_tmo_20020307_lrg.jpg",
+    "credit": "NASA Earth Observatory · MODIS / Terra · Public domain · кадрирование",
+    "onscreen": "NASA Earth Observatory · MODIS / Terra · Public domain · кадр",
+    "size": [
+      900,
+      1600
+    ],
+    "description": "То же место 07.03.2002, MODIS на спутнике Terra. Ледник распался на голубую смесь из ледяной каши и айсбергов. Цвета как у NASA, без изменений. Вырезка x 430–1330, y 0–1600 исходника 1600×1600 (9:16), без изменения размера и цвета; та же вырезка у снимка 31.01.2002.",
+    "page": "https://science.nasa.gov/earth/earth-observatory/world-of-change/larsen-b/",
+    "downloaded": "23.12.2026, curl, «Download large image» со страницы …/larsen-b/all-images/ (JPEG 1600×1600); NASA: «generally are not subject to copyright in the United States», «NASA should be acknowledged as the source of the material» (nasa.gov/nasa-brand-center/images-and-media)",
+    "original_kept": "reels/r207-lednik-larsen/orig/larsenb_tmo_20020307_lrg.jpg",
+    "cropped_from": "larsenb_tmo_20020307_lrg.jpg"
+  }
+]

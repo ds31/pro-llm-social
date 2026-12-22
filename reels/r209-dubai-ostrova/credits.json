@@ -1,0 +1,38 @@
+[
+  {
+    "file": "dubai-2000.jpg",
+    "title": "dubai_ast_20001111_cyl.jpg — NASA Earth Observatory, «World of Change: Urbanization of Dubai»",
+    "author": "NASA Earth Observatory, данные ASTER / Terra (NASA, METI)",
+    "license": "public domain",
+    "source": "https://assets.science.nasa.gov/content/dam/science/esd/eo/woc/images/dubai/dubai_ast_20001111_cyl.jpg",
+    "credit": "NASA Earth Observatory · ASTER / Terra · Public domain · кадрирование",
+    "onscreen": "NASA Earth Observatory · ASTER / Terra · Public domain · кадр",
+    "size": [
+      1179,
+      2096
+    ],
+    "description": "Побережье Дубая (ОАЭ, Персидский залив), 11.11.2000, прибор ASTER на спутнике Terra. До постройки острова. Цвета условные: растительность красная, вода тёмно-синяя, голая земля коричневая, постройки серые и голубоватые. Цвета как у NASA, без изменений. Вырезка x 0–1179, y 204–2300 исходника 3000×3000 (9:16), без изменения размера и цвета.",
+    "page": "https://science.nasa.gov/earth/earth-observatory/world-of-change/dubai/",
+    "downloaded": "23.12.2026, curl, ссылка «Download large image» со страницы «All Images» (JPEG 3000×3000); подпись снимка на странице: «Earth Observatory»; NASA: «generally are not subject to copyright in the United States», «NASA should be acknowledged as the source of the material» (nasa.gov/nasa-brand-center/images-and-media)",
+    "original_kept": "reels/r209-dubai-ostrova/orig/dubai_ast_20001111_cyl.jpg",
+    "cropped_from": "dubai_ast_20001111_cyl.jpg"
+  },
+  {
+    "file": "dubai-2011.jpg",
+    "title": "dubai_ast_20110425_cyl.jpg — NASA Earth Observatory, «World of Change: Urbanization of Dubai»",
+    "author": "NASA Earth Observatory, данные ASTER / Terra (NASA, METI)",
+    "license": "public domain",
+    "source": "https://assets.science.nasa.gov/content/dam/science/esd/eo/woc/images/dubai/dubai_ast_20110425_cyl.jpg",
+    "credit": "NASA Earth Observatory · ASTER / Terra · Public domain · кадрирование",
+    "onscreen": "NASA Earth Observatory · ASTER / Terra · Public domain · кадр",
+    "size": [
+      1179,
+      2096
+    ],
+    "description": "Побережье Дубая (ОАЭ, Персидский залив), 2011 год (подпись снимка на странице — April 25, 2011), прибор ASTER на спутнике Terra. Насыпной остров Palm Jumeirah и группа насыпных островов севернее. Цвета условные: растительность красная. Цвета как у NASA, без изменений. Вырезка x 0–1179, y 206–2302 исходника 3000×3000 (9:16), без изменения размера и цвета; сдвиг на 2 точки по вертикали совмещает снимок с кадром 2000 года (проверено: сдвиг 0).",
+    "page": "https://science.nasa.gov/earth/earth-observatory/world-of-change/dubai/",
+    "downloaded": "23.12.2026, curl, ссылка «Download large image» со страницы «All Images» (JPEG 3000×3000); подпись снимка на странице: «Earth Observatory»; NASA: «generally are not subject to copyright in the United States», «NASA should be acknowledged as the source of the material» (nasa.gov/nasa-brand-center/images-and-media)",
+    "original_kept": "reels/r209-dubai-ostrova/orig/dubai_ast_20110425_cyl.jpg",
+    "cropped_from": "dubai_ast_20110425_cyl.jpg"
+  }
+]

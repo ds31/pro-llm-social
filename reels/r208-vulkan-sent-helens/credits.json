@@ -1,0 +1,38 @@
+[
+  {
+    "file": "helens-1986.jpg",
+    "title": "sthelens_tm5_19860911_lrg.jpg — NASA Earth Observatory, «World of Change: Devastation and Recovery at Mt. St. Helens», снимок 11.09.1986",
+    "author": "NASA Earth Observatory, снимки спутников Landsat",
+    "license": "public domain",
+    "source": "https://assets.science.nasa.gov/content/dam/science/esd/eo/woc/images/sthelens/sthelens_tm5_19860911_lrg.jpg",
+    "credit": "NASA Earth Observatory · Landsat · Public domain · кадрирование",
+    "onscreen": "NASA Earth Observatory · Landsat · Public domain · кадр",
+    "size": [
+      1143,
+      2032
+    ],
+    "description": "Вулкан Сент-Хеленс (США) и местность к северу и югу от него, 11.09.1986, обычные цвета. Серое — вулканические выбросы («volcanic debris (gray in the images)»). Вырезка x 384–1527, y 44–2076 исходника 2054×2083 (9:16), без изменения размера и цвета. По имени файла (tm5) — прибор TM спутника Landsat 5; на странице названа только серия Landsat.",
+    "page": "https://science.nasa.gov/earth/earth-observatory/world-of-change/mt-st-helens/",
+    "downloaded": "23.12.2026, curl, файл «Download large image» со страницы «All Images» (…/mt-st-helens/all-images/); NASA: «generally are not subject to copyright in the United States», «NASA should be acknowledged as the source of the material» (nasa.gov/nasa-brand-center/images-and-media)",
+    "original_kept": "reels/r208-vulkan-sent-helens/orig/sthelens_tm5_19860911_lrg.jpg",
+    "cropped_from": "sthelens_tm5_19860911_lrg.jpg"
+  },
+  {
+    "file": "helens-2016.jpg",
+    "title": "sthelens_oli_20160828_lrg.jpg — NASA Earth Observatory, «World of Change: Devastation and Recovery at Mt. St. Helens», снимок 28.08.2016",
+    "author": "NASA Earth Observatory, снимки спутников Landsat",
+    "license": "public domain",
+    "source": "https://assets.science.nasa.gov/content/dam/science/esd/eo/woc/images/sthelens/sthelens_oli_20160828_lrg.jpg",
+    "credit": "NASA Earth Observatory · Landsat · Public domain · кадрирование",
+    "onscreen": "NASA Earth Observatory · Landsat · Public domain · кадр",
+    "size": [
+      2286,
+      4064
+    ],
+    "description": "То же место 28.08.2016, обычные цвета, последний снимок серии. Вырезка x 778–3064, y 14–4078 исходника 4096×4096 (9:16), без изменения размера и цвета; совмещена со снимком 1986 года (масштаб 2,0; сдвиг +9,5 и −74 точки, найден по общим точкам двух снимков). По имени файла (oli) — прибор OLI спутника Landsat 8; на странице названа только серия Landsat.",
+    "page": "https://science.nasa.gov/earth/earth-observatory/world-of-change/mt-st-helens/",
+    "downloaded": "23.12.2026, curl, файл «Download large image» со страницы «All Images» (…/mt-st-helens/all-images/); NASA: «generally are not subject to copyright in the United States», «NASA should be acknowledged as the source of the material» (nasa.gov/nasa-brand-center/images-and-media)",
+    "original_kept": "reels/r208-vulkan-sent-helens/orig/sthelens_oli_20160828_lrg.jpg",
+    "cropped_from": "sthelens_oli_20160828_lrg.jpg"
+  }
+]

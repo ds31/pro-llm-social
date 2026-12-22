@@ -1,0 +1,38 @@
+[
+  {
+    "file": "bolota-2002.jpg",
+    "title": "iraq_tmo_2002036_143_lrg.jpg — NASA Earth Observatory, «Reclaiming Mesopotamia’s Marshes», Image of the Day 06.05.2009",
+    "author": "NASA Earth Observatory / Robert Simmon, Jesse Allen, данные Terra MODIS (LAADS)",
+    "license": "public domain",
+    "source": "https://assets.science.nasa.gov/content/dam/science/esd/eo/images/imagerecords/38000/38409/iraq_tmo_2002036_143_lrg.jpg",
+    "credit": "NASA Earth Observatory / Robert Simmon, Jesse Allen · Terra MODIS · Public domain · кадрирование",
+    "onscreen": "NASA Earth Observatory / Robert Simmon, Jesse Allen · Terra MODIS · Public domain · кадр",
+    "size": [
+      749,
+      1332
+    ],
+    "description": "Юг Ирака, болота Месопотамии между Тигром и Евфратом, 05.02.2002, Terra MODIS, естественные цвета. По странице NASA: «near the peak of their desiccation». Цвета без изменений. Вырезка x 375–1124, y 0–1332 исходника 2000×1332 (9:16), без изменения размера и цвета; оба снимка совмещены (сдвиг 0).",
+    "page": "https://science.nasa.gov/earth/earth-observatory/reclaiming-mesopotamias-marshes-38409/",
+    "downloaded": "23.12.2026, curl, файл «Downloads» со страницы NASA EO (JPEG 2000×1332); NASA: «generally are not subject to copyright in the United States», «NASA should be acknowledged as the source of the material» (nasa.gov/nasa-brand-center/images-and-media)",
+    "original_kept": "reels/r211-bolota-mesopotamii/orig/iraq_tmo_2002036_143_lrg.jpg",
+    "cropped_from": "iraq_tmo_2002036_143_lrg.jpg"
+  },
+  {
+    "file": "bolota-2007.jpg",
+    "title": "iraq_tmo_2007039_143_lrg.jpg — NASA Earth Observatory, «Reclaiming Mesopotamia’s Marshes», Image of the Day 06.05.2009",
+    "author": "NASA Earth Observatory / Robert Simmon, Jesse Allen, данные Terra MODIS (LAADS)",
+    "license": "public domain",
+    "source": "https://assets.science.nasa.gov/content/dam/science/esd/eo/images/imagerecords/38000/38409/iraq_tmo_2007039_143_lrg.jpg",
+    "credit": "NASA Earth Observatory / Robert Simmon, Jesse Allen · Terra MODIS · Public domain · кадрирование",
+    "onscreen": "NASA Earth Observatory / Robert Simmon, Jesse Allen · Terra MODIS · Public domain · кадр",
+    "size": [
+      749,
+      1332
+    ],
+    "description": "То же место 08.02.2007, Terra MODIS, естественные цвета. По странице NASA: «after several years of recovery»; тёмное — стоячая вода и густые заросли. Цвета без изменений. Вырезка x 375–1124, y 0–1332 исходника 2000×1332 (9:16), без изменения размера и цвета; оба снимка совмещены (сдвиг 0).",
+    "page": "https://science.nasa.gov/earth/earth-observatory/reclaiming-mesopotamias-marshes-38409/",
+    "downloaded": "23.12.2026, curl, файл «Downloads» со страницы NASA EO (JPEG 2000×1332); NASA: «generally are not subject to copyright in the United States», «NASA should be acknowledged as the source of the material» (nasa.gov/nasa-brand-center/images-and-media)",
+    "original_kept": "reels/r211-bolota-mesopotamii/orig/iraq_tmo_2007039_143_lrg.jpg",
+    "cropped_from": "iraq_tmo_2007039_143_lrg.jpg"
+  }
+]

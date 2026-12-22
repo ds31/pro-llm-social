@@ -1,0 +1,38 @@
+[
+  {
+    "file": "lednik-1986.jpg",
+    "title": "columbia_tm5_1986209_lrg.jpg — NASA Earth Observatory, «World of Change: Columbia Glacier, Alaska»",
+    "author": "NASA Earth Observatory / Jesse Allen, Robert Simmon, данные Landsat (USGS)",
+    "license": "public domain",
+    "source": "https://assets.science.nasa.gov/content/dam/science/esd/eo/woc/images/columbia_glacier/columbia_tm5_1986209_lrg.jpg",
+    "credit": "NASA Earth Observatory / Jesse Allen, Robert Simmon · Landsat / USGS · Public domain · кадрирование",
+    "onscreen": "NASA Earth Observatory / Jesse Allen, Robert Simmon · Landsat / USGS · Public domain · кадр",
+    "size": [
+      540,
+      960
+    ],
+    "description": "Ледник Колумбия (Аляска), 1986 год, Landsat 5 TM. На странице «All Images» дата — «July 29, 1986», в имени файла день года 209 (28 июля); в кадре стоит только год. Условные цвета NASA (коротковолновый и ближний инфракрасный + зелёный): «snow and ice appear bright cyan, vegetation is green, … open water is dark blue». Цвета без изменений. Вырезка x 796–1336, y 110–1070 исходника 1920×1080 (9:16), без изменения размера и цвета; оба снимка совмещены: исходник 1986 года сдвинут относительно 2024-го на (216, 110) точек при том же масштабе.",
+    "page": "https://science.nasa.gov/earth/earth-observatory/world-of-change/columbia-glacier/",
+    "downloaded": "23.12.2026, curl, ссылка «Download large image» со страницы «All Images» серии (science.nasa.gov/earth/earth-observatory/world-of-change/columbia-glacier/all-images/); NASA: «generally are not subject to copyright in the United States», «NASA should be acknowledged as the source of the material» (nasa.gov/nasa-brand-center/images-and-media), данные Landsat — USGS",
+    "original_kept": "reels/r210-lednik-kolumbiya/orig/columbia_tm5_1986209_lrg.jpg",
+    "cropped_from": "columbia_tm5_1986209_lrg.jpg"
+  },
+  {
+    "file": "lednik-2024.jpg",
+    "title": "columbia_oli_20240805_lrg.jpg — NASA Earth Observatory, «World of Change: Columbia Glacier, Alaska»",
+    "author": "NASA Earth Observatory / Jesse Allen, Robert Simmon, данные Landsat (USGS)",
+    "license": "public domain",
+    "source": "https://assets.science.nasa.gov/content/dam/science/esd/eo/woc/images/columbia_glacier/columbia_oli_20240805_lrg.jpg",
+    "credit": "NASA Earth Observatory / Jesse Allen, Robert Simmon · Landsat / USGS · Public domain · кадрирование",
+    "onscreen": "NASA Earth Observatory / Jesse Allen, Robert Simmon · Landsat / USGS · Public domain · кадр",
+    "size": [
+      540,
+      960
+    ],
+    "description": "Ледник Колумбия (Аляска), 05.08.2024 («August 5, 2024» на странице «All Images»), Landsat 8 OLI. Те же условные цвета NASA: лёд и снег ярко-голубые, растительность зелёная, открытая вода тёмно-синяя. Цвета без изменений. Вырезка x 580–1120, y 0–960 исходника 1440×960 (9:16), без изменения размера и цвета; оба снимка совмещены: исходник 1986 года сдвинут относительно 2024-го на (216, 110) точек при том же масштабе.",
+    "page": "https://science.nasa.gov/earth/earth-observatory/world-of-change/columbia-glacier/",
+    "downloaded": "23.12.2026, curl, ссылка «Download large image» со страницы «All Images» серии (science.nasa.gov/earth/earth-observatory/world-of-change/columbia-glacier/all-images/); NASA: «generally are not subject to copyright in the United States», «NASA should be acknowledged as the source of the material» (nasa.gov/nasa-brand-center/images-and-media), данные Landsat — USGS",
+    "original_kept": "reels/r210-lednik-kolumbiya/orig/columbia_oli_20240805_lrg.jpg",
+    "cropped_from": "columbia_oli_20240805_lrg.jpg"
+  }
+]
