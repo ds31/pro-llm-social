@@ -1,0 +1,56 @@
+[
+  {
+    "file": "batagaika-1991.jpg",
+    "title": "1991_Crater-Size.png — USGS EROS, «1991 Landsat Image of the Batagaika Crater» (пара «Expansion of the Batagaika Crater, 1991-2024», 12.12.2024)",
+    "author": "USGS Earth Resources Observation and Science (EROS) Center, снимок Landsat",
+    "license": "public domain",
+    "source": "https://d9-wret.s3.us-west-2.amazonaws.com/assets/palladium/production/s3fs-public/media/images/1991_Crater-Size.png",
+    "credit": "USGS EROS Center · Landsat · Public domain · кадрирование",
+    "onscreen": "USGS EROS Center · Landsat · Public domain · кадр",
+    "size": [
+      180,
+      320
+    ],
+    "description": "Батагайка (Якутия), снимок Landsat 1991 года. Подпись USGS: «1991 Landsat Image of the Batagaika Crater», «This is a Landsat image from 1991.» Цвета без изменений. Вырезка x 185–365, y 165–485 исходника 581×555, без изменения размера и цвета; та же вырезка, что у batagaika-2024.jpg.",
+    "page": "https://www.usgs.gov/media/images/1991-landsat-image-batagaika-crater",
+    "downloaded": "22.12.2026, curl, кнопка «Original» на странице снимка USGS (PNG 581×555); на странице: «Sources/Usage: Public Domain.»",
+    "original_kept": "reels/r198-batagaika/orig/1991_Crater-Size.png",
+    "cropped_from": "1991_Crater-Size.png"
+  },
+  {
+    "file": "batagaika-2024.jpg",
+    "title": "2024_Crater-Size.png — USGS EROS, «2024 Landsat Image of Batagaika Crater» (пара «Expansion of the Batagaika Crater, 1991-2024», 12.12.2024)",
+    "author": "USGS Earth Resources Observation and Science (EROS) Center, снимок Landsat",
+    "license": "public domain",
+    "source": "https://d9-wret.s3.us-west-2.amazonaws.com/assets/palladium/production/s3fs-public/media/images/2024_Crater-Size.png",
+    "credit": "USGS EROS Center · Landsat · Public domain · кадрирование",
+    "onscreen": "USGS EROS Center · Landsat · Public domain · кадр",
+    "size": [
+      180,
+      320
+    ],
+    "description": "Батагайка (Якутия), снимок Landsat 2024 года. Подпись USGS: «2024 Landsat Image of Batagaika Crater», «This is a Landsat image from 2024.», дата на странице «June 2024 (approx.)». Цвета без изменений. Вырезка x 185–365, y 165–485 исходника 581×555, без изменения размера и цвета; та же вырезка, что у batagaika-1991.jpg.",
+    "page": "https://www.usgs.gov/media/images/2024-landsat-image-batagaika-crater",
+    "downloaded": "22.12.2026, curl, кнопка «Original» на странице снимка USGS (PNG 581×555); на странице: «Sources/Usage: Public Domain.»",
+    "original_kept": "reels/r198-batagaika/orig/2024_Crater-Size.png",
+    "cropped_from": "2024_Crater-Size.png"
+  },
+  {
+    "file": "batagaika-2016.jpg",
+    "title": "batagaika_oli_2016159_lrg.jpg — NASA Earth Observatory, «Batagaika Crater Expands», Image of the Day 27.04.2017",
+    "author": "NASA Earth Observatory / Jesse Allen, данные Landsat 8 (USGS)",
+    "license": "public domain",
+    "source": "https://assets.science.nasa.gov/content/dam/science/esd/eo/images/imagerecords/90000/90104/batagaika_oli_2016159_lrg.jpg",
+    "credit": "NASA Earth Observatory / Jesse Allen · Landsat 8 / USGS · Public domain · кадрирование",
+    "onscreen": "NASA Earth Observatory / Jesse Allen · Landsat 8 / USGS · Public domain · кадр",
+    "size": [
+      1080,
+      1920
+    ],
+    "description": "Батагайка (Якутия), 07.06.2016, Landsat 8 OLI, естественные цвета. NASA: «The natural-color image above was captured on June 7, 2016 by the Operational Land Imager (OLI) on the Landsat 8 satellite.» Цвета без изменений. Вырезка x 515–1595, y 820–2740 исходника 4000×4000, без изменения размера и цвета.",
+    "page": "https://science.nasa.gov/earth/earth-observatory/batagaika-crater-expands-90104/",
+    "downloaded": "22.12.2026, curl, файл «Downloads» со страницы NASA EO (JPEG 4000×4000); NASA: «generally are not subject to copyright in the United States», «NASA should be acknowledged as the source of the material» (nasa.gov/nasa-brand-center/images-and-media), данные Landsat — USGS",
+    "original_kept": "reels/r198-batagaika/orig/batagaika_oli_2016159_lrg.jpg",
+    "cropped_from": "batagaika_oli_2016159_lrg.jpg"
+  }
+]

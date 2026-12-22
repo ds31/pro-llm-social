@@ -1,0 +1,56 @@
+[
+  {
+    "file": "magadi-nov.jpg",
+    "title": "lakemagadi_oli_20261119_lrg.jpg — NASA Earth Observatory, «Many Shades of Lake Magadi», Image of the Day 15.12.2026",
+    "author": "NASA Earth Observatory / Lauren Dauphin, данные Landsat 8 (USGS)",
+    "license": "public domain",
+    "source": "https://assets.science.nasa.gov/content/dam/science/esd/eo/images/iotd/2026/many-shades-of-lake-magadi/lakemagadi_oli_20261119_lrg.jpg",
+    "credit": "NASA Earth Observatory / Lauren Dauphin · Landsat 8 / USGS · Public domain · кадрирование",
+    "onscreen": "NASA Earth Observatory / Lauren Dauphin · Landsat 8 / USGS · Public domain · кадр",
+    "size": [
+      980,
+      1742
+    ],
+    "description": "Озеро Магади (Кения), 19.11.2026, Landsat 8 OLI. Подпись NASA: «Much of the water in a V-shaped lake appears bright red.» Цвета без изменений. Вырезка x 700–1680, y 370–2112 исходника 2400×2400, без изменения размера и цвета.",
+    "page": "https://science.nasa.gov/earth/earth-observatory/many-shades-of-lake-magadi/",
+    "downloaded": "22.12.2026, curl, файл «Downloads» со страницы NASA EO (JPEG 2400×2400); NASA: «generally are not subject to copyright in the United States», «NASA should be acknowledged as the source of the material» (nasa.gov/nasa-brand-center/images-and-media), данные Landsat — USGS",
+    "cropped_from": "lakemagadi_oli_20261119_lrg.jpg",
+    "original_kept": "reels/r196-ozero-magadi/orig/lakemagadi_oli_20261119_lrg.jpg"
+  },
+  {
+    "file": "magadi-dek.jpg",
+    "title": "lakemagadi_oli2_20261213_lrg.jpg — NASA Earth Observatory, «Many Shades of Lake Magadi», Image of the Day 15.12.2026",
+    "author": "NASA Earth Observatory / Lauren Dauphin, данные Landsat 9 (USGS)",
+    "license": "public domain",
+    "source": "https://assets.science.nasa.gov/content/dam/science/esd/eo/images/iotd/2026/many-shades-of-lake-magadi/lakemagadi_oli2_20261213_lrg.jpg",
+    "credit": "NASA Earth Observatory / Lauren Dauphin · Landsat 9 / USGS · Public domain · кадрирование",
+    "onscreen": "NASA Earth Observatory / Lauren Dauphin · Landsat 9 / USGS · Public domain · кадр",
+    "size": [
+      980,
+      1742
+    ],
+    "description": "Озеро Магади (Кения), 13.12.2026, Landsat 9 OLI. Подпись NASA: «Portions of the lakebed of a V-shaped lake appear light pink to white, while segments along the edges are shades of green.» Цвета без изменений. Вырезка x 700–1680, y 370–2112 — та же, что у magadi-nov.jpg; снимки совмещены (сдвиг 0).",
+    "page": "https://science.nasa.gov/earth/earth-observatory/many-shades-of-lake-magadi/",
+    "downloaded": "22.12.2026, curl, файл «Downloads» со страницы NASA EO (JPEG 2400×2400); NASA: «generally are not subject to copyright in the United States», «NASA should be acknowledged as the source of the material» (nasa.gov/nasa-brand-center/images-and-media), данные Landsat — USGS",
+    "cropped_from": "lakemagadi_oli2_20261213_lrg.jpg",
+    "original_kept": "reels/r196-ozero-magadi/orig/lakemagadi_oli2_20261213_lrg.jpg"
+  },
+  {
+    "file": "magadi-blizko.jpg",
+    "title": "lakemagadi_oli_20261119_lrg.jpg — NASA Earth Observatory, «Many Shades of Lake Magadi», Image of the Day 15.12.2026",
+    "author": "NASA Earth Observatory / Lauren Dauphin, данные Landsat 8 (USGS)",
+    "license": "public domain",
+    "source": "https://assets.science.nasa.gov/content/dam/science/esd/eo/images/iotd/2026/many-shades-of-lake-magadi/lakemagadi_oli_20261119_lrg.jpg",
+    "credit": "NASA Earth Observatory / Lauren Dauphin · Landsat 8 / USGS · Public domain · кадрирование",
+    "onscreen": "NASA Earth Observatory / Lauren Dauphin · Landsat 8 / USGS · Public domain · кадр",
+    "size": [
+      450,
+      800
+    ],
+    "description": "Озеро Магади (Кения), 19.11.2026, Landsat 8 OLI. Подпись NASA: «Much of the water in a V-shaped lake appears bright red.» Цвета без изменений. Крупный план воды: вырезка x 930–1380, y 1000–1800 исходника 2400×2400, без изменения цвета.",
+    "page": "https://science.nasa.gov/earth/earth-observatory/many-shades-of-lake-magadi/",
+    "downloaded": "22.12.2026, curl, файл «Downloads» со страницы NASA EO (JPEG 2400×2400); NASA: «generally are not subject to copyright in the United States», «NASA should be acknowledged as the source of the material» (nasa.gov/nasa-brand-center/images-and-media), данные Landsat — USGS",
+    "cropped_from": "lakemagadi_oli_20261119_lrg.jpg",
+    "original_kept": "reels/r196-ozero-magadi/orig/lakemagadi_oli_20261119_lrg.jpg"
+  }
+]

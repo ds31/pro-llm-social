@@ -1,0 +1,38 @@
+[
+  {
+    "file": "ostrov-1984.jpg",
+    "title": "ak_alsekglacier_tm5_19840705_lrg.jpg — NASA Earth Observatory, «Alaska’s Brand New Island», Image of the Day 08.09.2025",
+    "author": "NASA Earth Observatory / Michala Garrison, данные Landsat 5 (USGS)",
+    "license": "public domain",
+    "source": "https://assets.science.nasa.gov/content/dam/science/esd/eo/images/imagerecords/154000/154764/ak_alsekglacier_tm5_19840705_lrg.jpg",
+    "credit": "NASA Earth Observatory / Michala Garrison · Landsat 5 / USGS · Public domain · кадрирование",
+    "onscreen": "NASA Earth Observatory / Michala Garrison · Landsat 5 / USGS · Public domain · кадр",
+    "size": [
+      298,
+      530
+    ],
+    "description": "Ледник Алсек и гора Prow Knob (юго-восток Аляски), 05.07.1984, Landsat 5 TM. Цвета без изменений. Вырезка x 300–598, y 0–530 исходника 720×530 (9:16), без изменения размера и цвета; оба снимка совмещены (сдвиг 0).",
+    "page": "https://science.nasa.gov/earth/earth-observatory/alaskas-brand-new-island-154764/",
+    "downloaded": "22.12.2026, curl, файл «Downloads» со страницы NASA EO (JPEG 720×530); NASA: «generally are not subject to copyright in the United States», «NASA should be acknowledged as the source of the material» (nasa.gov/nasa-brand-center/images-and-media), данные Landsat — USGS",
+    "original_kept": "reels/r200-ostrov-alyaska/orig/ak_alsekglacier_tm5_19840705_lrg.jpg",
+    "cropped_from": "ak_alsekglacier_tm5_19840705_lrg.jpg"
+  },
+  {
+    "file": "ostrov-2025.jpg",
+    "title": "ak_alsekglacier_oli2_20250806_lrg.jpg — NASA Earth Observatory, «Alaska’s Brand New Island», Image of the Day 08.09.2025",
+    "author": "NASA Earth Observatory / Michala Garrison, данные Landsat 9 (USGS)",
+    "license": "public domain",
+    "source": "https://assets.science.nasa.gov/content/dam/science/esd/eo/images/imagerecords/154000/154764/ak_alsekglacier_oli2_20250806_lrg.jpg",
+    "credit": "NASA Earth Observatory / Michala Garrison · Landsat 9 / USGS · Public domain · кадрирование",
+    "onscreen": "NASA Earth Observatory / Michala Garrison · Landsat 9 / USGS · Public domain · кадр",
+    "size": [
+      298,
+      530
+    ],
+    "description": "Озеро Алсек и остров Prow Knob (юго-восток Аляски), 06.08.2025, Landsat 9 OLI-2. Цвета без изменений. Вырезка x 300–598, y 0–530 исходника 720×530 (9:16), без изменения размера и цвета; оба снимка совмещены (сдвиг 0).",
+    "page": "https://science.nasa.gov/earth/earth-observatory/alaskas-brand-new-island-154764/",
+    "downloaded": "22.12.2026, curl, файл «Downloads» со страницы NASA EO (JPEG 720×530); NASA: «generally are not subject to copyright in the United States», «NASA should be acknowledged as the source of the material» (nasa.gov/nasa-brand-center/images-and-media), данные Landsat — USGS",
+    "original_kept": "reels/r200-ostrov-alyaska/orig/ak_alsekglacier_oli2_20250806_lrg.jpg",
+    "cropped_from": "ak_alsekglacier_oli2_20250806_lrg.jpg"
+  }
+]

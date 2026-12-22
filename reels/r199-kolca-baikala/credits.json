@@ -1,0 +1,38 @@
+[
+  {
+    "file": "baikal-kolco.jpg",
+    "title": "lakebaikalring_oli_201692_lrg.jpg — NASA Earth Observatory, «Baikal’s Giant Ice Rings», Image of the Day 30.01.2020",
+    "author": "NASA Earth Observatory / Lauren Dauphin, данные Landsat 8 (USGS)",
+    "license": "public domain",
+    "source": "https://assets.science.nasa.gov/content/dam/science/esd/eo/images/imagerecords/146000/146220/lakebaikalring_oli_201692_lrg.jpg",
+    "credit": "NASA Earth Observatory / Lauren Dauphin · Landsat 8 / USGS · Public domain · кадрирование",
+    "onscreen": "NASA Earth Observatory / Lauren Dauphin · Landsat 8 / USGS · Public domain · кадр",
+    "size": [
+      1080,
+      1920
+    ],
+    "description": "Кольцо на льду Байкала у мыса Нижнее Изголовье, 01.04.2016, Landsat 8 OLI. NASA: «The thin ice of the ring appears darker and more transparent than the whiter, thicker ice surrounding it.» Цвета без изменений. Вырезка x 1036–2116, y 267–2187 исходника 3939×2949, без изменения размера и цвета.",
+    "page": "https://science.nasa.gov/earth/earth-observatory/baikals-giant-ice-rings-146220/",
+    "downloaded": "22.12.2026, curl, файл «Downloads» со страницы NASA EO; NASA: «generally are not subject to copyright in the United States», «NASA should be acknowledged as the source of the material» (nasa.gov/nasa-brand-center/images-and-media), данные Landsat — USGS",
+    "original_kept": "reels/r199-kolca-baikala/orig/lakebaikalring_oli_201692_lrg.jpg",
+    "cropped_from": "lakebaikalring_oli_201692_lrg.jpg"
+  },
+  {
+    "file": "baikal-ves.jpg",
+    "title": "lakebaikal_tmo_2019115_lrg.jpg — NASA Earth Observatory, «Baikal’s Giant Ice Rings», Image of the Day 30.01.2020",
+    "author": "NASA Earth Observatory / Lauren Dauphin, данные MODIS (NASA EOSDIS/LANCE, GIBS/Worldview)",
+    "license": "public domain",
+    "source": "https://assets.science.nasa.gov/content/dam/science/esd/eo/images/imagerecords/146000/146220/lakebaikal_tmo_2019115_lrg.jpg",
+    "credit": "NASA Earth Observatory / Lauren Dauphin · Terra MODIS / NASA · Public domain · кадрирование",
+    "onscreen": "NASA Earth Observatory / Lauren Dauphin · Terra MODIS / NASA · Public domain · кадр",
+    "size": [
+      1350,
+      2400
+    ],
+    "description": "Байкал подо льдом, 25.04.2019, MODIS на спутнике Terra. NASA: «…acquired an image (above) of the most recent Baikal ice rings detected by satellites.» Цвета без изменений. Вырезка x 1500–2850, y 800–3200 исходника 4553×4613, без изменения цвета.",
+    "page": "https://science.nasa.gov/earth/earth-observatory/baikals-giant-ice-rings-146220/",
+    "downloaded": "22.12.2026, curl, файл «Downloads» со страницы NASA EO; NASA: «generally are not subject to copyright in the United States», «NASA should be acknowledged as the source of the material» (nasa.gov/nasa-brand-center/images-and-media), данные MODIS — NASA EOSDIS/LANCE и GIBS/Worldview",
+    "original_kept": "reels/r199-kolca-baikala/orig/lakebaikal_tmo_2019115_lrg.jpg",
+    "cropped_from": "lakebaikal_tmo_2019115_lrg.jpg"
+  }
+]

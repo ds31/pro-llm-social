@@ -1,0 +1,20 @@
+[
+  {
+    "file": "ciklony.jpg",
+    "title": "twincyclones_vir_20261210_lrg.jpg — NASA Earth Observatory, «Twin Cyclones, Opposite Spin», Image of the Day 11.12.2026",
+    "author": "NASA Earth Observatory / Michala Garrison, данные VIIRS, спутник NOAA-20",
+    "license": "public domain",
+    "source": "https://assets.science.nasa.gov/content/dam/science/esd/eo/images/iotd/2026/twin-cyclones,-opposite-spin/twincyclones_vir_20261210_lrg.jpg",
+    "credit": "NASA Earth Observatory / Michala Garrison · NOAA-20 VIIRS · Public domain · кадрирование",
+    "onscreen": "NASA Earth Observatory / Michala Garrison · NOAA-20 VIIRS · Public domain · кадр",
+    "size": [
+      900,
+      1600
+    ],
+    "description": "Тропические циклоны Kaani (к северу от экватора, вверху) и Bertrand (к югу, внизу) над Индийским океаном, 10.12.2026, VIIRS на спутнике NOAA-20. Подпись NASA: «Twin tropical cyclones swirl on either side of the equator over the Indian Ocean in this image acquired by the VIIRS (Visible Infrared Imaging Radiometer Suite) on the NOAA-20 satellite on December 10, 2026.» Вырезка x 625–1525, y 0–1600 исходника 2160×1600, без изменения размера и цвета.",
+    "page": "https://science.nasa.gov/earth/earth-observatory/twin-cyclones-opposite-spin/",
+    "downloaded": "22.12.2026, curl, файл «Downloads» со страницы NASA EO (JPEG 2160×1600); NASA: «generally are not subject to copyright in the United States», «NASA should be acknowledged as the source of the material» (nasa.gov/nasa-brand-center/images-and-media)",
+    "original_kept": "reels/r197-dva-ciklona/orig/twincyclones_vir_20261210_lrg.jpg",
+    "cropped_from": "twincyclones_vir_20261210_lrg.jpg"
+  }
+]
