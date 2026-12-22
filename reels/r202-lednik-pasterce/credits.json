@@ -1,0 +1,38 @@
+[
+  {
+    "file": "lednik-1985.jpg",
+    "title": "pasterzeglacier_tm5_19850822_lrg.jpg — NASA Earth Observatory, «Pasterze Hangs on as Austria’s Largest Glacier», Image of the Day 31.08.2026",
+    "author": "NASA Earth Observatory / Michala Garrison, данные Landsat 5 (USGS)",
+    "license": "public domain",
+    "source": "https://assets.science.nasa.gov/content/dam/science/esd/eo/images/iotd/2026/pasterze-hangs-on-as-austria%E2%80%99s-largest-glacier/pasterzeglacier_tm5_19850822_lrg.jpg",
+    "credit": "NASA Earth Observatory / Michala Garrison · Landsat 5 / USGS · Public domain · кадрирование",
+    "onscreen": "NASA Earth Observatory / Michala Garrison · Landsat 5 / USGS · Public domain · кадр",
+    "size": [
+      360,
+      640
+    ],
+    "description": "Ледник Пастерце (Восточные Альпы, Австрия), 22.08.1985, Landsat 5 TM. Цвета без изменений. Вырезка x 1500–1860, y 1373–2013 исходника 3282×3063 (9:16), без изменения размера и цвета; оба снимка совмещены (сдвиг 0).",
+    "page": "https://science.nasa.gov/earth/earth-observatory/pasterze-hangs-on-as-austrias-largest-glacier/",
+    "downloaded": "23.12.2026, curl, файл «Downloads» со страницы NASA EO (JPEG 3282×3063); NASA: «generally are not subject to copyright in the United States», «NASA should be acknowledged as the source of the material» (nasa.gov/nasa-brand-center/images-and-media), данные Landsat — USGS",
+    "original_kept": "reels/r202-lednik-pasterce/orig/pasterzeglacier_tm5_19850822_lrg.jpg",
+    "cropped_from": "pasterzeglacier_tm5_19850822_lrg.jpg"
+  },
+  {
+    "file": "lednik-2026.jpg",
+    "title": "pasterzeglacier_oli2_20260815_lrg.jpg — NASA Earth Observatory, «Pasterze Hangs on as Austria’s Largest Glacier», Image of the Day 31.08.2026",
+    "author": "NASA Earth Observatory / Michala Garrison, данные Landsat 9 (USGS)",
+    "license": "public domain",
+    "source": "https://assets.science.nasa.gov/content/dam/science/esd/eo/images/iotd/2026/pasterze-hangs-on-as-austria%E2%80%99s-largest-glacier/pasterzeglacier_oli2_20260815_lrg.jpg",
+    "credit": "NASA Earth Observatory / Michala Garrison · Landsat 9 / USGS · Public domain · кадрирование",
+    "onscreen": "NASA Earth Observatory / Michala Garrison · Landsat 9 / USGS · Public domain · кадр",
+    "size": [
+      360,
+      640
+    ],
+    "description": "Ледник Пастерце (Восточные Альпы, Австрия), 15.08.2026, Landsat 9 OLI. Цвета без изменений. Вырезка x 1500–1860, y 1373–2013 исходника 3282×3063 (9:16), без изменения размера и цвета; оба снимка совмещены (сдвиг 0).",
+    "page": "https://science.nasa.gov/earth/earth-observatory/pasterze-hangs-on-as-austrias-largest-glacier/",
+    "downloaded": "23.12.2026, curl, файл «Downloads» со страницы NASA EO (JPEG 3282×3063); NASA: «generally are not subject to copyright in the United States», «NASA should be acknowledged as the source of the material» (nasa.gov/nasa-brand-center/images-and-media), данные Landsat — USGS",
+    "original_kept": "reels/r202-lednik-pasterce/orig/pasterzeglacier_oli2_20260815_lrg.jpg",
+    "cropped_from": "pasterzeglacier_oli2_20260815_lrg.jpg"
+  }
+]

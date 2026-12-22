@@ -1,0 +1,38 @@
+[
+  {
+    "file": "bereg-2000.jpg",
+    "title": "terrafirstlast_tmo_20000224_lrg.jpg — NASA Earth Observatory, «Terra’s Parting Shot», Image of the Day 17.12.2026",
+    "author": "NASA Earth Observatory / Lauren Dauphin, данные MODIS (спутник Terra): NASA EOSDIS LANCE и GIBS/Worldview",
+    "license": "public domain",
+    "source": "https://assets.science.nasa.gov/content/dam/science/esd/eo/images/iotd/2026/terra%E2%80%99s-parting-shot/terrafirstlast_tmo_20000224_lrg.jpg",
+    "credit": "NASA Earth Observatory / Lauren Dauphin · Terra MODIS · Public domain · кадрирование",
+    "onscreen": "NASA Earth Observatory / Lauren Dauphin · Terra MODIS · Public domain · кадр",
+    "page": "https://science.nasa.gov/earth/earth-observatory/terras-parting-shot/",
+    "downloaded": "23.12.2026, curl, файл «Downloads» со страницы NASA EO (JPEG 2877×2480); NASA: «generally are not subject to copyright in the United States», «NASA should be acknowledged as the source of the material» (nasa.gov/nasa-brand-center/images-and-media)",
+    "original_kept": "reels/r204-terra-posledniy-snimok/orig/terrafirstlast_tmo_20000224_lrg.jpg",
+    "size": [
+      1080,
+      1920
+    ],
+    "cropped_from": "terrafirstlast_tmo_20000224_lrg.jpg",
+    "description": "Побережье залива на юге США (Техас и запад Луизианы), 24.02.2000, прибор MODIS на спутнике Terra. Подпись NASA: «A natural-color satellite image of the Gulf Coast in 2000 from southern Texas to eastern Louisiana. Clouds cover most of the land, while the water offshore is mostly clear.» Тонкие серые линии — границы штатов, нанесены NASA. Цвета без изменений. Вырезка x 1006–2086, y 560–2480 исходника 2877×2480 (9:16), без изменения размера и цвета."
+  },
+  {
+    "file": "bereg-2026.jpg",
+    "title": "terrafirstlast_tmo_20261130_lrg.jpg — NASA Earth Observatory, «Terra’s Parting Shot», Image of the Day 17.12.2026",
+    "author": "NASA Earth Observatory / Lauren Dauphin, данные MODIS (спутник Terra): NASA EOSDIS LANCE и GIBS/Worldview",
+    "license": "public domain",
+    "source": "https://assets.science.nasa.gov/content/dam/science/esd/eo/images/iotd/2026/terra%E2%80%99s-parting-shot/terrafirstlast_tmo_20261130_lrg.jpg",
+    "credit": "NASA Earth Observatory / Lauren Dauphin · Terra MODIS · Public domain · кадрирование",
+    "onscreen": "NASA Earth Observatory / Lauren Dauphin · Terra MODIS · Public domain · кадр",
+    "page": "https://science.nasa.gov/earth/earth-observatory/terras-parting-shot/",
+    "downloaded": "23.12.2026, curl, файл «Downloads» со страницы NASA EO (JPEG 2877×2480); NASA: «generally are not subject to copyright in the United States», «NASA should be acknowledged as the source of the material» (nasa.gov/nasa-brand-center/images-and-media)",
+    "original_kept": "reels/r204-terra-posledniy-snimok/orig/terrafirstlast_tmo_20261130_lrg.jpg",
+    "size": [
+      1080,
+      1920
+    ],
+    "cropped_from": "terrafirstlast_tmo_20261130_lrg.jpg",
+    "description": "То же место 30.11.2026, прибор MODIS на спутнике Terra. Подпись NASA: «The same view of the Gulf Coast almost 27 years later. The scene is mostly cloud-free except over eastern Louisiana and areas just offshore.» Тонкие светлые линии — границы штатов, нанесены NASA. Цвета без изменений. Вырезка x 1006–2086, y 560–2480 — та же, что у bereg-2000.jpg; снимки на странице NASA совмещены (слайдер «было — стало»)."
+  }
+]

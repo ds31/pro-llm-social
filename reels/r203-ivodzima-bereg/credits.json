@@ -1,0 +1,38 @@
+[
+  {
+    "file": "bereg-okt.jpg",
+    "title": "iwojima_oli2_20261026_lrg.jpg — NASA Earth Observatory, «Eruption Extends Iwo Jima’s Beach», Image of the Day 24.11.2026",
+    "author": "NASA Earth Observatory / Michala Garrison, данные Landsat 9 (USGS)",
+    "license": "public domain",
+    "source": "https://assets.science.nasa.gov/content/dam/science/esd/eo/images/iotd/2026/eruption-enlarges-iwo-jima%E2%80%99s-beach/iwojima_oli2_20261026_lrg.jpg",
+    "credit": "NASA Earth Observatory / Michala Garrison · Landsat 9 / USGS · Public domain · кадрирование",
+    "onscreen": "NASA Earth Observatory / Michala Garrison · Landsat 9 / USGS · Public domain · кадр",
+    "size": [
+      900,
+      1600
+    ],
+    "description": "Остров Иводзима (Япония, Тихий океан), 26.10.2026, Landsat 9 OLI. До извержения: «the coast was still quiet». Цвета без изменений. Вырезка x 1757–2657, y 1020–2620 исходника 4590×3752 (9:16), без изменения размера и цвета; оба снимка совмещены (сдвиг 0).",
+    "page": "https://science.nasa.gov/earth/earth-observatory/eruption-extends-iwo-jimas-beach/",
+    "downloaded": "23.12.2026, curl, файл «Downloads» со страницы NASA EO (JPEG 4590×3752); NASA: «generally are not subject to copyright in the United States», «NASA should be acknowledged as the source of the material» (nasa.gov/nasa-brand-center/images-and-media), данные Landsat — USGS",
+    "original_kept": "reels/r203-ivodzima-bereg/orig/iwojima_oli2_20261026_lrg.jpg",
+    "cropped_from": "iwojima_oli2_20261026_lrg.jpg"
+  },
+  {
+    "file": "bereg-noyab.jpg",
+    "title": "iwojima_oli2_20261111_lrg.jpg — NASA Earth Observatory, «Eruption Extends Iwo Jima’s Beach», Image of the Day 24.11.2026",
+    "author": "NASA Earth Observatory / Michala Garrison, данные Landsat 9 (USGS)",
+    "license": "public domain",
+    "source": "https://assets.science.nasa.gov/content/dam/science/esd/eo/images/iotd/2026/eruption-enlarges-iwo-jima%E2%80%99s-beach/iwojima_oli2_20261111_lrg.jpg",
+    "credit": "NASA Earth Observatory / Michala Garrison · Landsat 9 / USGS · Public domain · кадрирование",
+    "onscreen": "NASA Earth Observatory / Michala Garrison · Landsat 9 / USGS · Public domain · кадр",
+    "size": [
+      900,
+      1600
+    ],
+    "description": "Остров Иводзима (Япония, Тихий океан), 11.11.2026, Landsat 9 OLI. Новая суша у юго-восточного берега; оранжевым NASA показало тепловой след извержения (коротковолновый инфракрасный канал), серый шлейф и полоса плавучей пемзы. Цвета как у NASA, без изменений. Вырезка x 1757–2657, y 1020–2620 исходника 4590×3752 (9:16), без изменения размера и цвета; оба снимка совмещены (сдвиг 0).",
+    "page": "https://science.nasa.gov/earth/earth-observatory/eruption-extends-iwo-jimas-beach/",
+    "downloaded": "23.12.2026, curl, файл «Downloads» со страницы NASA EO (JPEG 4590×3752); NASA: «generally are not subject to copyright in the United States», «NASA should be acknowledged as the source of the material» (nasa.gov/nasa-brand-center/images-and-media), данные Landsat — USGS",
+    "original_kept": "reels/r203-ivodzima-bereg/orig/iwojima_oli2_20261111_lrg.jpg",
+    "cropped_from": "iwojima_oli2_20261111_lrg.jpg"
+  }
+]

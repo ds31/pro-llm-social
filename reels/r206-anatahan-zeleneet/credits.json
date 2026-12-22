@@ -1,0 +1,38 @@
+[
+  {
+    "file": "ostrov-2025.jpg",
+    "title": "ISS074-E-4940_lrg.jpg — NASA Earth Observatory, «A Greener Anatahan», Image of the Day 07.12.2026",
+    "author": "NASA / ISS Crew Earth Observations Facility и Earth Science and Remote Sensing Unit, Johnson Space Center; экипаж МКС-74",
+    "license": "public domain",
+    "source": "https://assets.science.nasa.gov/content/dam/science/esd/eo/images/iotd/2026/a-greener-anatahan/ISS074-E-4940_lrg.jpg",
+    "credit": "NASA / ISS Crew Earth Observations, JSC · ISS074-E-4940 · Public domain · кадрирование",
+    "onscreen": "NASA / ISS Crew Earth Observations, JSC · ISS074-E-4940 · Public domain · кадр",
+    "size": [
+      2160,
+      3840
+    ],
+    "description": "Остров Анатахан (Северные Марианские острова), снимок астронавта с МКС 21.12.2025, Nikon Z9, 1120 мм. Цвета без изменений. Исходник 6483×4322 повёрнут на 90° по часовой стрелке (остров длинной стороной вдоль вертикального кадра; на странице NASA снимок тоже повёрнут — «north is down») и уменьшен до высоты 3840. Вырезка 9:16: x 210–2370, y 0–3840 повёрнутого и уменьшенного снимка 2560×3840 (весь остров целиком).",
+    "page": "https://science.nasa.gov/earth/earth-observatory/a-greener-anatahan/",
+    "downloaded": "23.12.2026, curl, файл «Downloads» со страницы NASA EO (JPEG 6483×4322, 23,87 МБ); NASA: «generally are not subject to copyright in the United States», «NASA should be acknowledged as the source of the material» (nasa.gov/nasa-brand-center/images-and-media)",
+    "original_kept": "reels/r206-anatahan-zeleneet/orig/ISS074-E-4940_lrg.jpg",
+    "cropped_from": "ISS074-E-4940_lrg.jpg"
+  },
+  {
+    "file": "pepel-2003.jpg",
+    "title": "ISS007-E-5366.JPG — снимок астронавта с МКС 11.05.2003; на NASA Earth Observatory — «First Recorded Eruption of Anatahan Volcano», Image of the Day 18.05.2003",
+    "author": "NASA Johnson Space Center, Earth Science and Remote Sensing Unit (в 2003 году — Earth Sciences and Image Analysis Laboratory); экипаж МКС-7",
+    "license": "public domain",
+    "source": "https://eol.jsc.nasa.gov/DatabaseImages/ESC/large/ISS007/ISS007-E-5366.JPG",
+    "credit": "NASA Johnson Space Center, Earth Science and Remote Sensing Unit · ISS007-E-5366 · Public domain · кадрирование",
+    "onscreen": "NASA Johnson Space Center, Earth Science and Remote Sensing Unit · ISS007-E-5366 · Public domain · кадр",
+    "size": [
+      1069,
+      1900
+    ],
+    "description": "Облако пепла над островом Анатахан 11.05.2003, 00:19 GMT, снимок астронавта с МКС, Kodak DCS760. Цвета без изменений. Тот же кадр ISS007-E-5366, что на странице NASA EO (там он 1000×621 и обрезан); взят в родном разрешении 3032×2064 из архива NASA «Gateway to Astronaut Photography of Earth». Вырезка 9:16: x 1500–2569, y 95–1995, без изменения размера и цвета; сверху срезан край станции, снизу — полоса с номером кадра.",
+    "page": "https://science.nasa.gov/earth/earth-observatory/first-recorded-eruption-of-anatahan-volcano/",
+    "downloaded": "23.12.2026, curl, архив NASA JSC eol.jsc.nasa.gov (JPEG 3032×2064); версия со страницы NASA EO (1000×621) лежит рядом в orig/; NASA: «generally are not subject to copyright in the United States», «NASA should be acknowledged as the source of the material» (nasa.gov/nasa-brand-center/images-and-media); условие архива: «Image courtesy of the Earth Science and Remote Sensing Unit, NASA Johnson Space Center», номер кадра в подписи (eol.jsc.nasa.gov/FAQ)",
+    "original_kept": "reels/r206-anatahan-zeleneet/orig/ISS007-E-5366_eol_large.jpg",
+    "cropped_from": "ISS007-E-5366.JPG (архив NASA JSC, 3032×2064)"
+  }
+]
