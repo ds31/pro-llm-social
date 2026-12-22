@@ -1,0 +1,130 @@
+[
+  {
+    "file": "readme-head.jpg",
+    "title": "block/buzz — README (заголовок и подзаголовок)",
+    "author": "github.com",
+    "license": "скриншот первоисточника",
+    "source": "https://github.com/block/buzz",
+    "credit": "скриншот github.com/block/buzz · README · 22.12.2026",
+    "onscreen": "скриншот github.com/block/buzz · README · 22.12.2026",
+    "size": [
+      2500,
+      810
+    ],
+    "description": "README репозитория block/buzz на GitHub; снят только блок статьи README (без шапки сайта и аватаров), увеличен для чтения; вырезаны заголовок, подзаголовок и строка ссылок",
+    "cropped_from": "readme-art.png"
+  },
+  {
+    "file": "vision-quote.jpg",
+    "title": "block/buzz — VISION_INFORMATION_FLOW.md (коммит 24b2559)",
+    "author": "github.com",
+    "license": "скриншот первоисточника",
+    "source": "https://github.com/block/buzz/blob/24b2559f45eec5779cbb7203d4716213dcdc1046/VISION_INFORMATION_FLOW.md",
+    "credit": "скриншот github.com/block/buzz · VISION_INFORMATION_FLOW.md · коммит 24b2559 · 22.12.2026",
+    "onscreen": "скриншот github.com/block/buzz · VISION_INFORMATION_FLOW.md · коммит 24b2559 · 22.12.2026",
+    "size": [
+      1450,
+      1240
+    ],
+    "description": "документ VISION_INFORMATION_FLOW.md на коммите 24b2559, абзац с фразой «We're not trying to solve prompt injection»; страница увеличена (zoom 2), вырезана правая колонка",
+    "cropped_from": "vision-z.png"
+  },
+  {
+    "file": "flow-0.jpg",
+    "title": "Как живёт событие в Buzz — кадр анимированной схемы из статьи",
+    "author": "Pro LLM",
+    "license": "CC0",
+    "source": "https://pro-llm.ru/blog/buzz.html (своя схема site/public/buzz-event-flow.svg)",
+    "credit": "схема pro-llm.ru по коду block/buzz · Pro LLM · CC0",
+    "onscreen": "схема pro-llm.ru по коду block/buzz · Pro LLM · CC0",
+    "size": [
+      2160,
+      1420
+    ],
+    "description": "собственная схема статьи; кадр SVG-анимации, рендер 2x, вырезка по высоте y 270–980; кадр 1 из 7 (сигнал идёт от сценария к агенту, харнессу, патчу и обратно в проверку подписи)"
+  },
+  {
+    "file": "flow-1.jpg",
+    "title": "Как живёт событие в Buzz — кадр анимированной схемы из статьи",
+    "author": "Pro LLM",
+    "license": "CC0",
+    "source": "https://pro-llm.ru/blog/buzz.html (своя схема site/public/buzz-event-flow.svg)",
+    "credit": "схема pro-llm.ru по коду block/buzz · Pro LLM · CC0",
+    "onscreen": "схема pro-llm.ru по коду block/buzz · Pro LLM · CC0",
+    "size": [
+      2160,
+      1420
+    ],
+    "description": "собственная схема статьи; кадр SVG-анимации, рендер 2x, вырезка по высоте y 270–980; кадр 2 из 7 (сигнал идёт от сценария к агенту, харнессу, патчу и обратно в проверку подписи)"
+  },
+  {
+    "file": "flow-2.jpg",
+    "title": "Как живёт событие в Buzz — кадр анимированной схемы из статьи",
+    "author": "Pro LLM",
+    "license": "CC0",
+    "source": "https://pro-llm.ru/blog/buzz.html (своя схема site/public/buzz-event-flow.svg)",
+    "credit": "схема pro-llm.ru по коду block/buzz · Pro LLM · CC0",
+    "onscreen": "схема pro-llm.ru по коду block/buzz · Pro LLM · CC0",
+    "size": [
+      2160,
+      1420
+    ],
+    "description": "собственная схема статьи; кадр SVG-анимации, рендер 2x, вырезка по высоте y 270–980; кадр 3 из 7 (сигнал идёт от сценария к агенту, харнессу, патчу и обратно в проверку подписи)"
+  },
+  {
+    "file": "flow-3.jpg",
+    "title": "Как живёт событие в Buzz — кадр анимированной схемы из статьи",
+    "author": "Pro LLM",
+    "license": "CC0",
+    "source": "https://pro-llm.ru/blog/buzz.html (своя схема site/public/buzz-event-flow.svg)",
+    "credit": "схема pro-llm.ru по коду block/buzz · Pro LLM · CC0",
+    "onscreen": "схема pro-llm.ru по коду block/buzz · Pro LLM · CC0",
+    "size": [
+      2160,
+      1420
+    ],
+    "description": "собственная схема статьи; кадр SVG-анимации, рендер 2x, вырезка по высоте y 270–980; кадр 4 из 7 (сигнал идёт от сценария к агенту, харнессу, патчу и обратно в проверку подписи)"
+  },
+  {
+    "file": "flow-4.jpg",
+    "title": "Как живёт событие в Buzz — кадр анимированной схемы из статьи",
+    "author": "Pro LLM",
+    "license": "CC0",
+    "source": "https://pro-llm.ru/blog/buzz.html (своя схема site/public/buzz-event-flow.svg)",
+    "credit": "схема pro-llm.ru по коду block/buzz · Pro LLM · CC0",
+    "onscreen": "схема pro-llm.ru по коду block/buzz · Pro LLM · CC0",
+    "size": [
+      2160,
+      1420
+    ],
+    "description": "собственная схема статьи; кадр SVG-анимации, рендер 2x, вырезка по высоте y 270–980; кадр 5 из 7 (сигнал идёт от сценария к агенту, харнессу, патчу и обратно в проверку подписи)"
+  },
+  {
+    "file": "flow-5.jpg",
+    "title": "Как живёт событие в Buzz — кадр анимированной схемы из статьи",
+    "author": "Pro LLM",
+    "license": "CC0",
+    "source": "https://pro-llm.ru/blog/buzz.html (своя схема site/public/buzz-event-flow.svg)",
+    "credit": "схема pro-llm.ru по коду block/buzz · Pro LLM · CC0",
+    "onscreen": "схема pro-llm.ru по коду block/buzz · Pro LLM · CC0",
+    "size": [
+      2160,
+      1420
+    ],
+    "description": "собственная схема статьи; кадр SVG-анимации, рендер 2x, вырезка по высоте y 270–980; кадр 6 из 7 (сигнал идёт от сценария к агенту, харнессу, патчу и обратно в проверку подписи)"
+  },
+  {
+    "file": "flow-6.jpg",
+    "title": "Как живёт событие в Buzz — кадр анимированной схемы из статьи",
+    "author": "Pro LLM",
+    "license": "CC0",
+    "source": "https://pro-llm.ru/blog/buzz.html (своя схема site/public/buzz-event-flow.svg)",
+    "credit": "схема pro-llm.ru по коду block/buzz · Pro LLM · CC0",
+    "onscreen": "схема pro-llm.ru по коду block/buzz · Pro LLM · CC0",
+    "size": [
+      2160,
+      1420
+    ],
+    "description": "собственная схема статьи; кадр SVG-анимации, рендер 2x, вырезка по высоте y 270–980; кадр 7 из 7 (сигнал идёт от сценария к агенту, харнессу, патчу и обратно в проверку подписи)"
+  }
+]
